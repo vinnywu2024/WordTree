@@ -1,0 +1,118 @@
+{
+  "long": [
+    {"en": "The rope is very long.", "zh": "这根绳子很长。"},
+    {"en": "She has long black hair.", "zh": "她留着黑色的长发。"}
+  ],
+  "love": [
+    {"en": "I love my family very much.", "zh": "我非常爱我的家人。"},
+    {"en": "We all love our school.", "zh": "我们都爱我们的学校。"}
+  ],
+  "make": [
+    {"en": "Let us make a birthday card.", "zh": "我们做一张生日卡片吧。"},
+    {"en": "I can make a small cake.", "zh": "我会做一个小蛋糕。"}
+  ],
+  "man": [
+    {"en": "The tall man is my uncle.", "zh": "那个高个子男人是我叔叔。"},
+    {"en": "Who is that man over there?", "zh": "那边那个男人是谁？"}
+  ],
+  "map": [
+    {"en": "This is a map of China.", "zh": "这是一张中国地图。"},
+    {"en": "I can read the map.", "zh": "我会看地图。"}
+  ],
+  "me": [
+    {"en": "Please look at me.", "zh": "请看着我。"},
+    {"en": "Can you help me?", "zh": "你能帮帮我吗？"}
+  ],
+  "meat": [
+    {"en": "I do not eat too much meat.", "zh": "我不吃太多肉。"},
+    {"en": "The meat in the shop is fresh.", "zh": "店里的肉很新鲜。"}
+  ],
+  "milk": [
+    {"en": "I drink a glass of milk every morning.", "zh": "我每天早上喝一杯牛奶。"},
+    {"en": "The milk is warm and sweet.", "zh": "牛奶又温又甜。"}
+  ],
+  "miss": [
+    {"en": "Good morning, Miss Li.", "zh": "早上好，李老师。"},
+    {"en": "Miss Wang is our English teacher.", "zh": "王老师是我们的英语老师。"}
+  ],
+  "monkey": [
+    {"en": "The little monkey is very clever.", "zh": "这只小猴子很聪明。"},
+    {"en": "Look at the monkey in the tree.", "zh": "看树上的猴子。"}
+  ],
+  "mother": [
+    {"en": "My mother is a kind doctor.", "zh": "我妈妈是一位和蔼的医生。"},
+    {"en": "I help my mother at home.", "zh": "我在家帮妈妈。"}
+  ],
+  "mouth": [
+    {"en": "Open your mouth, please.", "zh": "请张开嘴。"},
+    {"en": "My mouth is small and red.", "zh": "我的嘴又小又红。"}
+  ],
+  "mr": [
+    {"en": "Mr Green is our new teacher.", "zh": "格林先生是我们的新老师。"},
+    {"en": "Good morning, Mr Brown.", "zh": "早上好，布朗先生。"}
+  ],
+  "much": [
+    {"en": "Thank you very much.", "zh": "非常感谢你。"},
+    {"en": "There is not much water in the cup.", "zh": "杯子里水不多了。"}
+  ],
+  "mum": [
+    {"en": "Mum, I am hungry now.", "zh": "妈妈，我现在饿了。"},
+    {"en": "My mum can cook nice food.", "zh": "我妈妈会做好吃的。"}
+  ],
+  "name": [
+    {"en": "My name is Tom.", "zh": "我叫汤姆。"},
+    {"en": "What is your name?", "zh": "你叫什么名字？"}
+  ],
+  "neighbour": [
+    {"en": "Mr Wang is our new neighbour.", "zh": "王先生是我们的新邻居。"},
+    {"en": "Our neighbours are very friendly.", "zh": "我们的邻居很友好。"}
+  ],
+  "nice": [
+    {"en": "You look nice today.", "zh": "你今天看起来很好看。"},
+    {"en": "It is a nice sunny day.", "zh": "今天是个晴朗的好天气。"}
+  ],
+  "nine": [
+    {"en": "I am nine years old.", "zh": "我九岁了。"},
+    {"en": "Three and six is nine.", "zh": "三加六等于九。"}
+  ],
+  "nineteen": [
+    {"en": "There are nineteen girls in our class.", "zh": "我们班有十九个女孩。"},
+    {"en": "My room number is nineteen.", "zh": "我的房间号是十九。"}
+  ],
+  "noodle": [
+    {"en": "I like beef noodles for lunch.", "zh": "我午餐喜欢吃牛肉面。"},
+    {"en": "The hot noodles smell nice.", "zh": "热腾腾的面条闻起来很香。"}
+  ],
+  "nose": [
+    {"en": "Touch your nose with your finger.", "zh": "用手指摸摸你的鼻子。"},
+    {"en": "The rabbit has a small nose.", "zh": "兔子有一个小鼻子。"}
+  ],
+  "now": [
+    {"en": "Let us go home now.", "zh": "我们现在回家吧。"},
+    {"en": "It is raining outside now.", "zh": "外面现在正在下雨。"}
+  ],
+  "o'clock": [
+    {"en": "I get up at seven o'clock.", "zh": "我七点起床。"},
+    {"en": "It is nine o'clock in the morning.", "zh": "现在是早上九点。"}
+  ],
+  "old": [
+    {"en": "How old is your brother?", "zh": "你弟弟几岁了？"},
+    {"en": "This is an old photo.", "zh": "这是一张旧照片。"}
+  ],
+  "on": [
+    {"en": "My pen is on the desk.", "zh": "我的钢笔在书桌上。"},
+    {"en": "Put the box on the table.", "zh": "把盒子放在桌子上。"}
+  ],
+  "one": [
+    {"en": "I have only one red apple.", "zh": "我只有一个红苹果。"},
+    {"en": "One and one makes two.", "zh": "一加一等于二。"}
+  ],
+  "or": [
+    {"en": "Would you like tea or milk?", "zh": "你想喝茶还是牛奶？"},
+    {"en": "Is the bag red or blue?", "zh": "这个书包是红色还是蓝色？"}
+  ],
+  "orange": [
+    {"en": "The sweet orange is on the plate.", "zh": "甜橙子在盘子里。"},
+    {"en": "I have an orange schoolbag.", "zh": "我有一个橙色的书包。"}
+  ]
+}

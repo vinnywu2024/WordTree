@@ -1,0 +1,74 @@
+{
+  "panda": [
+    {"en": "The giant panda is black and white.", "zh": "大熊猫是黑白相间的。"},
+    {"en": "Pandas love eating bamboo.", "zh": "熊猫喜欢吃竹子。"}
+  ],
+  "paper": [
+    {"en": "I draw on a piece of white paper.", "zh": "我在一张白纸上画画。"},
+    {"en": "Can you give me some paper?", "zh": "你能给我一些纸吗？"}
+  ],
+  "pay": [
+    {"en": "I pay ten yuan for the book.", "zh": "我花十元买这本书。"},
+    {"en": "Let me pay for the lunch today.", "zh": "今天的午餐我来付钱。"}
+  ],
+  "pen": [
+    {"en": "This blue pen is new.", "zh": "这支蓝色的钢笔是新的。"},
+    {"en": "Please write with a pen.", "zh": "请用钢笔写。"}
+  ],
+  "pencil": [
+    {"en": "My pencil is too short now.", "zh": "我的铅笔现在太短了。"},
+    {"en": "I have a yellow pencil in my bag.", "zh": "我书包里有一支黄色的铅笔。"}
+  ],
+  "pet": [
+    {"en": "I keep a little dog as a pet.", "zh": "我养了一只小狗当宠物。"},
+    {"en": "My pet cat likes fish.", "zh": "我的宠物猫喜欢鱼。"}
+  ],
+  "picture": [
+    {"en": "Look at this beautiful picture.", "zh": "看这幅漂亮的画。"},
+    {"en": "I draw a picture of my family.", "zh": "我画一幅全家福。"}
+  ],
+  "piggy bank": [
+    {"en": "I put my coins in the piggy bank.", "zh": "我把硬币放进存钱罐。"},
+    {"en": "My piggy bank is full now.", "zh": "我的存钱罐现在满了。"}
+  ],
+  "pink": [
+    {"en": "Her new dress is pink.", "zh": "她的新裙子是粉色的。"},
+    {"en": "I like the pink flowers.", "zh": "我喜欢粉色的花。"}
+  ],
+  "plate": [
+    {"en": "The small cake is on a plate.", "zh": "小蛋糕在盘子里。"},
+    {"en": "Wash your plate after lunch.", "zh": "午饭后洗洗你的盘子。"}
+  ],
+  "purple": [
+    {"en": "The sweet grapes are purple.", "zh": "甜葡萄是紫色的。"},
+    {"en": "She has a pretty purple hat.", "zh": "她有一顶漂亮的紫色帽子。"}
+  ],
+  "put": [
+    {"en": "Put your books in the bag.", "zh": "把你的书放进书包。"},
+    {"en": "Put the pen on the desk, please.", "zh": "请把钢笔放在书桌上。"}
+  ],
+  "rabbit": [
+    {"en": "The white rabbit has long ears.", "zh": "白兔有长长的耳朵。"},
+    {"en": "A rabbit runs very fast.", "zh": "兔子跑得很快。"}
+  ],
+  "red": [
+    {"en": "The big apple is red.", "zh": "这个大苹果是红色的。"},
+    {"en": "I like the little red car.", "zh": "我喜欢那辆红色的小车。"}
+  ],
+  "red panda": [
+    {"en": "The red panda is small and cute.", "zh": "小熊猫又小又可爱。"},
+    {"en": "Red pandas live high in the mountains.", "zh": "小熊猫生活在高山上。"}
+  ],
+  "rice": [
+    {"en": "We eat rice for lunch every day.", "zh": "我们每天午饭吃米饭。"},
+    {"en": "The bowl of rice is hot.", "zh": "这碗米饭很烫。"}
+  ],
+  "right": [
+    {"en": "Raise your right hand, please.", "zh": "请举起你的右手。"},
+    {"en": "Your answer is right.", "zh": "你的答案是对的。"}
+  ],
+  "ruler": [
+    {"en": "I have a new long ruler.", "zh": "我有一把新的长尺子。"},
+    {"en": "The short ruler is on the book.", "zh": "短尺子在书上。"}
+  ]
+}

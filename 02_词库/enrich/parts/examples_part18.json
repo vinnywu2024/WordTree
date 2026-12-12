@@ -1,0 +1,138 @@
+{
+  "lovely": [
+    {"en": "What a lovely sunny day!", "zh": "多美好的晴朗日子！"},
+    {"en": "The lovely baby is smiling at me.", "zh": "可爱的宝宝正对着我笑。"}
+  ],
+  "magazine": [
+    {"en": "I read a kids' magazine after school.", "zh": "放学后我读儿童杂志。"},
+    {"en": "An old magazine is on the sofa.", "zh": "沙发上有一本旧杂志。"}
+  ],
+  "matter": [
+    {"en": "What's the matter with you today?", "zh": "你今天怎么了？"},
+    {"en": "It doesn't matter, don't worry.", "zh": "没关系，别担心。"}
+  ],
+  "maybe": [
+    {"en": "Maybe he is still at school.", "zh": "也许他还在学校。"},
+    {"en": "Maybe it will rain tomorrow.", "zh": "明天也许会下雨。"}
+  ],
+  "monday": [
+    {"en": "We go back to school on Monday.", "zh": "我们星期一回到学校。"},
+    {"en": "There is an English test next Monday.", "zh": "下周一有英语测试。"}
+  ],
+  "mountain": [
+    {"en": "We climb the high mountain in autumn.", "zh": "秋天我们爬高山。"},
+    {"en": "White snow covers the mountain top.", "zh": "白雪覆盖着山顶。"}
+  ],
+  "move": [
+    {"en": "Let us move the heavy box together.", "zh": "我们一起搬重箱子吧。"},
+    {"en": "They move into a new bright house.", "zh": "他们搬进明亮的新房子。"}
+  ],
+  "mrs": [
+    {"en": "Mrs Green is our kind teacher.", "zh": "格林太太是我们和蔼的老师。"},
+    {"en": "Good morning, Mrs Brown.", "zh": "早上好，布朗太太。"}
+  ],
+  "must": [
+    {"en": "I must finish my homework first.", "zh": "我必须先完成作业。"},
+    {"en": "You must be careful on the road.", "zh": "你在路上一定要小心。"}
+  ],
+  "nature": [
+    {"en": "We love the beauty of nature.", "zh": "我们热爱大自然的美。"},
+    {"en": "There is a quiet nature park near here.", "zh": "附近有一个安静的自然公园。"}
+  ],
+  "night": [
+    {"en": "Bright stars shine at night.", "zh": "明亮的星星在夜晚闪烁。"},
+    {"en": "I read a story book at night.", "zh": "我晚上读故事书。"}
+  ],
+  "northeast": [
+    {"en": "The old city is in the northeast.", "zh": "这座古城在东北方。"},
+    {"en": "We travel to the snowy northeast in winter.", "zh": "冬天我们去多雪的东北旅行。"}
+  ],
+  "palace": [
+    {"en": "There is an old famous palace in the city.", "zh": "城里有一座古老著名的宫殿。"},
+    {"en": "The palace is known around the world.", "zh": "这座宫殿举世闻名。"}
+  ],
+  "parent": [
+    {"en": "My parents are both busy doctors.", "zh": "我父母都是忙碌的医生。"},
+    {"en": "I help my parents with the chores.", "zh": "我帮父母做家务。"}
+  ],
+  "phone": [
+    {"en": "The little phone is ringing now.", "zh": "小电话现在响了。"},
+    {"en": "I talk to my friend on the phone.", "zh": "我和朋友通电话。"}
+  ],
+  "piano": [
+    {"en": "She plays the piano very well.", "zh": "她钢琴弹得很好。"},
+    {"en": "There is a black piano in the room.", "zh": "房间里有一架黑色钢琴。"}
+  ],
+  "ping-pong": [
+    {"en": "We play ping-pong together after school.", "zh": "放学后我们一起打乒乓球。"},
+    {"en": "Ping-pong is a fun fast sport.", "zh": "乒乓球是有趣又快节奏的运动。"}
+  ],
+  "plan": [
+    {"en": "We make a travel plan for the weekend.", "zh": "我们为周末制定旅行计划。"},
+    {"en": "What is your plan for Sunday?", "zh": "你星期天有什么计划？"}
+  ],
+  "plane": [
+    {"en": "The big plane flies high in the sky.", "zh": "大飞机在高空飞行。"},
+    {"en": "We go to the island by plane.", "zh": "我们坐飞机去那座岛。"}
+  ],
+  "plant": [
+    {"en": "The little green plant grows fast.", "zh": "绿色的小植物长得很快。"},
+    {"en": "We plant young trees in spring.", "zh": "春天我们种小树。"}
+  ],
+  "player": [
+    {"en": "He is a strong football player.", "zh": "他是一名强壮的足球运动员。"},
+    {"en": "There are five players in each team.", "zh": "每队有五名队员。"}
+  ],
+  "police station": [
+    {"en": "The police station is on the left.", "zh": "警察局在左边。"},
+    {"en": "My uncle works at the police station.", "zh": "我叔叔在警察局工作。"}
+  ],
+  "post office": [
+    {"en": "There is a post office near the bank.", "zh": "银行附近有一家邮局。"},
+    {"en": "I send a letter at the post office.", "zh": "我在邮局寄一封信。"}
+  ],
+  "project": [
+    {"en": "We do a science project together.", "zh": "我们一起做科学项目。"},
+    {"en": "The class project is about little plants.", "zh": "班级项目是关于小植物的。"}
+  ],
+  "pull": [
+    {"en": "Pull the heavy door open, please.", "zh": "请把沉重的门拉开。"},
+    {"en": "They pull the long rope together.", "zh": "他们一起拉长长的绳子。"}
+  ],
+  "push": [
+    {"en": "Push the door gently, please.", "zh": "请轻轻推一下门。"},
+    {"en": "Do not push in the quiet line.", "zh": "安静排队时不要推挤。"}
+  ],
+  "raincoat": [
+    {"en": "Put on your raincoat in the rain.", "zh": "下雨时穿上你的雨衣。"},
+    {"en": "The yellow raincoat over there is hers.", "zh": "那边那件黄色雨衣是她的。"}
+  ],
+  "rest": [
+    {"en": "We have a rest after the long walk.", "zh": "走了很久后我们休息一下。"},
+    {"en": "Have a good rest at home today.", "zh": "今天在家好好休息。"}
+  ],
+  "river": [
+    {"en": "The long river runs through the city.", "zh": "长长的河流穿过城市。"},
+    {"en": "There is an old bridge over the river.", "zh": "河上有一座旧桥。"}
+  ],
+  "road": [
+    {"en": "The wide road is clean and safe.", "zh": "宽阔的马路干净又安全。"},
+    {"en": "There are many busy cars on the road.", "zh": "路上有许多繁忙的汽车。"}
+  ],
+  "robot": [
+    {"en": "The clever robot can walk and talk.", "zh": "聪明的机器人会走路、说话。"},
+    {"en": "I have a little white toy robot.", "zh": "我有一个白色的小玩具机器人。"}
+  ],
+  "root": [
+    {"en": "The strong root grows under the ground.", "zh": "强壮的根在地下生长。"},
+    {"en": "Trees hold the soil with their roots.", "zh": "树木用根固定土壤。"}
+  ],
+  "rope": [
+    {"en": "We jump the rope in PE class.", "zh": "体育课上我们跳绳。"},
+    {"en": "The long thick rope is very strong.", "zh": "又长又粗的绳子很结实。"}
+  ],
+  "round": [
+    {"en": "The bright moon is round tonight.", "zh": "今晚明亮的月亮很圆。"},
+    {"en": "The little baby has a round face.", "zh": "小宝宝有一张圆圆的脸。"}
+  ]
+}

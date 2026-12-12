@@ -1,0 +1,122 @@
+{
+  "afraid": [
+    {"en": "Do not be afraid of the little dog.", "zh": "别害怕这只小狗。"},
+    {"en": "She is afraid of the dark night.", "zh": "她害怕漆黑的夜晚。"}
+  ],
+  "agree": [
+    {"en": "I agree with your good idea.", "zh": "我同意你的好主意。"},
+    {"en": "We all agree to the new plan.", "zh": "我们都同意这个新计划。"}
+  ],
+  "angry": [
+    {"en": "Please do not be angry with me.", "zh": "请别生我的气。"},
+    {"en": "He feels angry at the loud noise.", "zh": "他对吵闹的噪音感到生气。"}
+  ],
+  "answer": [
+    {"en": "Your answer to the question is right.", "zh": "你这道题的答案是对的。"},
+    {"en": "Please answer my question in English.", "zh": "请用英语回答我的问题。"}
+  ],
+  "app": [
+    {"en": "This little app helps me learn words.", "zh": "这个小应用帮我学单词。"},
+    {"en": "I open the word app on my phone.", "zh": "我在手机上打开单词应用。"}
+  ],
+  "ask": [
+    {"en": "May I ask you a question?", "zh": "我可以问你一个问题吗？"},
+    {"en": "She asks the teacher for help.", "zh": "她向老师请求帮助。"}
+  ],
+  "australia": [
+    {"en": "Cute kangaroos live in Australia.", "zh": "可爱的袋鼠生活在澳大利亚。"},
+    {"en": "My new pen pal is from Australia.", "zh": "我的新笔友来自澳大利亚。"}
+  ],
+  "bank": [
+    {"en": "There is a bank near our school.", "zh": "我们学校附近有一家银行。"},
+    {"en": "I save my pocket money in the bank.", "zh": "我把零花钱存进银行。"}
+  ],
+  "because": [
+    {"en": "I like apples because they are sweet.", "zh": "我喜欢苹果，因为它们很甜。"},
+    {"en": "He stays home because it rains hard.", "zh": "他因为下大雨待在家里。"}
+  ],
+  "beef": [
+    {"en": "I like a bowl of beef noodles.", "zh": "我喜欢吃一碗牛肉面。"},
+    {"en": "There is some fresh beef on the plate.", "zh": "盘子里有些新鲜牛肉。"}
+  ],
+  "before": [
+    {"en": "Wash your hands before every meal.", "zh": "每顿饭前洗手。"},
+    {"en": "I finish my homework before dinner.", "zh": "我晚饭前完成作业。"}
+  ],
+  "bike": [
+    {"en": "I ride my bike to school every day.", "zh": "我每天骑自行车上学。"},
+    {"en": "His new blue bike looks cool.", "zh": "他蓝色的新自行车看起来很酷。"}
+  ],
+  "bookstore": [
+    {"en": "I buy story books in the bookstore.", "zh": "我在书店买故事书。"},
+    {"en": "There is a small bookstore on the corner.", "zh": "拐角处有一家小书店。"}
+  ],
+  "bridge": [
+    {"en": "There is an old bridge over the river.", "zh": "河上有一座旧桥。"},
+    {"en": "We walk slowly across the bridge.", "zh": "我们慢慢走过桥。"}
+  ],
+  "bring": [
+    {"en": "Please bring your workbook tomorrow.", "zh": "明天请带上你的练习册。"},
+    {"en": "She brings a small gift for me.", "zh": "她给我带来一份小礼物。"}
+  ],
+  "brush": [
+    {"en": "I brush my teeth twice every day.", "zh": "我每天刷两次牙。"},
+    {"en": "Please pass me the soft brush.", "zh": "请把软刷子递给我。"}
+  ],
+  "building": [
+    {"en": "There are many tall buildings in the city.", "zh": "城市里有许多高楼。"},
+    {"en": "Our school is a bright new building.", "zh": "我们学校是一栋明亮的新楼。"}
+  ],
+  "carry": [
+    {"en": "Let me carry the heavy box for you.", "zh": "我帮你搬这个重箱子。"},
+    {"en": "He carries a big bag on his back.", "zh": "他背上背着一个大包。"}
+  ],
+  "centre": [
+    {"en": "There is a shopping centre near here.", "zh": "附近有一个购物中心。"},
+    {"en": "The city library is in the centre.", "zh": "市图书馆在市中心。"}
+  ],
+  "check": [
+    {"en": "Let me check your homework carefully.", "zh": "让我仔细检查你的作业。"},
+    {"en": "Please check your answers after the test.", "zh": "考试后请核对你的答案。"}
+  ],
+  "chess": [
+    {"en": "I play chess with my father at night.", "zh": "我晚上和爸爸下棋。"},
+    {"en": "Chess is a game for clever minds.", "zh": "国际象棋是考验智慧的游戏。"}
+  ],
+  "cinema": [
+    {"en": "We watch a new film in the cinema.", "zh": "我们在电影院看一部新电影。"},
+    {"en": "There is a cinema near the city park.", "zh": "城市公园附近有一家电影院。"}
+  ],
+  "city": [
+    {"en": "I live in a big busy city.", "zh": "我住在一座繁忙的大城市。"},
+    {"en": "The city is bright at night.", "zh": "夜晚的城市灯火通明。"}
+  ],
+  "clever": [
+    {"en": "The clever boy learns new words fast.", "zh": "这个聪明的男孩学新单词很快。"},
+    {"en": "What a clever little monkey!", "zh": "多聪明的小猴子！"}
+  ],
+  "close": [
+    {"en": "Please close the window before rain.", "zh": "下雨前请关上窗户。"},
+    {"en": "The little shop closes at nine.", "zh": "小店九点关门。"}
+  ],
+  "coconut": [
+    {"en": "The round coconut grows on tall trees.", "zh": "圆圆的椰子长在高高的树上。"},
+    {"en": "I like cold sweet coconut juice.", "zh": "我喜欢冰凉甘甜的椰子汁。"}
+  ],
+  "community": [
+    {"en": "We live in a warm friendly community.", "zh": "我们住在温暖友好的社区。"},
+    {"en": "There is a small park in our community.", "zh": "我们社区里有一个小公园。"}
+  ],
+  "crossing": [
+    {"en": "Turn left at the second crossing.", "zh": "在第二个十字路口左转。"},
+    {"en": "Be careful when you cross the crossing.", "zh": "过路口时要小心。"}
+  ],
+  "culture": [
+    {"en": "We learn about old Chinese culture.", "zh": "我们学习古老的中国文化。"},
+    {"en": "Tasty food is part of our culture.", "zh": "美食是我们文化的一部分。"}
+  ],
+  "dangerous": [
+    {"en": "It is dangerous to play with fire.", "zh": "玩火是很危险的。"},
+    {"en": "The wet road is dangerous for cars.", "zh": "湿滑的路面对汽车很危险。"}
+  ]
+}

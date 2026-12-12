@@ -1,0 +1,122 @@
+{
+  "from": [
+    {"en": "I come from the city of Xi'an.", "zh": "我来自西安这座城市。"},
+    {"en": "Here is a letter from my friend.", "zh": "这是我朋友来的一封信。"}
+  ],
+  "fruit": [
+    {"en": "Fresh fruit is good for our health.", "zh": "新鲜水果对我们的健康有益。"},
+    {"en": "There is much sweet fruit on the table.", "zh": "桌子上有很多甜水果。"}
+  ],
+  "gift": [
+    {"en": "This little gift is just for you.", "zh": "这份小礼物正是给你的。"},
+    {"en": "I open my birthday gifts happily.", "zh": "我开心地打开生日礼物。"}
+  ],
+  "giraffe": [
+    {"en": "The tall giraffe has a long neck.", "zh": "高高的长颈鹿有长脖子。"},
+    {"en": "Giraffes eat leaves high in the trees.", "zh": "长颈鹿吃树上高处的叶子。"}
+  ],
+  "girl": [
+    {"en": "The little girl is singing a song.", "zh": "小女孩正在唱歌。"},
+    {"en": "Three girls dance under the tree.", "zh": "三个女孩在树下跳舞。"}
+  ],
+  "go": [
+    {"en": "Let us go to school together.", "zh": "我们一起上学吧。"},
+    {"en": "I go back home at five o'clock.", "zh": "我五点回家。"}
+  ],
+  "good": [
+    {"en": "Milk is good for growing children.", "zh": "牛奶对成长中的孩子有益。"},
+    {"en": "Have a good day at school!", "zh": "祝你在学校度过愉快的一天！"}
+  ],
+  "grandfather": [
+    {"en": "My grandfather is seventy years old.", "zh": "我爷爷七十岁了。"},
+    {"en": "Grandfather tells us funny stories.", "zh": "爷爷给我们讲有趣的故事。"}
+  ],
+  "grandma": [
+    {"en": "Grandma makes nice pork dumplings.", "zh": "奶奶包的猪肉饺子很好吃。"},
+    {"en": "I visit my grandma every Sunday.", "zh": "我每个星期天看望奶奶。"}
+  ],
+  "grandmother": [
+    {"en": "My grandmother has soft white hair.", "zh": "我奶奶有着柔软的白发。"},
+    {"en": "Grandmother loves her little garden.", "zh": "奶奶喜欢她的小花园。"}
+  ],
+  "grandpa": [
+    {"en": "Grandpa walks slowly in the park.", "zh": "爷爷在公园里慢慢散步。"},
+    {"en": "I help grandpa water the flowers.", "zh": "我帮爷爷浇花。"}
+  ],
+  "grape": [
+    {"en": "The purple grapes taste sweet.", "zh": "紫葡萄尝起来很甜。"},
+    {"en": "We pick fresh grapes on the farm.", "zh": "我们在农场摘新鲜葡萄。"}
+  ],
+  "green": [
+    {"en": "The young grass is green in spring.", "zh": "春天嫩草是绿色的。"},
+    {"en": "I like green beans and other vegetables.", "zh": "我喜欢青豆和其他蔬菜。"}
+  ],
+  "hand": [
+    {"en": "Wash your hands before every meal.", "zh": "每顿饭前洗手。"},
+    {"en": "Raise your hand to answer the question.", "zh": "举手回答问题。"}
+  ],
+  "has": [
+    {"en": "She has a pretty red school bag.", "zh": "她有一个漂亮的红色书包。"},
+    {"en": "The little dog has a short tail.", "zh": "这只小狗尾巴很短。"}
+  ],
+  "have": [
+    {"en": "I have two good friends in class.", "zh": "我在班里有两个好朋友。"},
+    {"en": "We have our lunch at twelve.", "zh": "我们十二点吃午饭。"}
+  ],
+  "he": [
+    {"en": "He is my clever little brother.", "zh": "他是我聪明的弟弟。"},
+    {"en": "He likes playing football after school.", "zh": "他放学后喜欢踢足球。"}
+  ],
+  "healthy": [
+    {"en": "Apples and vegetables keep us healthy.", "zh": "苹果和蔬菜让我们保持健康。"},
+    {"en": "A healthy body makes us happy.", "zh": "健康的身体让我们快乐。"}
+  ],
+  "hear": [
+    {"en": "I hear a little bird singing outside.", "zh": "我听到外面有小鸟唱歌。"},
+    {"en": "Can you hear me clearly now?", "zh": "你现在能听清我说话吗？"}
+  ],
+  "help": [
+    {"en": "Let me help you carry the box.", "zh": "我来帮你搬箱子。"},
+    {"en": "Thanks a lot for your kind help.", "zh": "非常感谢你好心的帮助。"}
+  ],
+  "her": [
+    {"en": "Her English name is Lucy.", "zh": "她的英文名字叫露西。"},
+    {"en": "I really like her pink dress.", "zh": "我真喜欢她的粉色裙子。"}
+  ],
+  "home": [
+    {"en": "There is no place quite like home.", "zh": "没有什么地方比得上家。"},
+    {"en": "I stay at home on rainy days.", "zh": "下雨天我待在家里。"}
+  ],
+  "in": [
+    {"en": "My blue pen is in the box.", "zh": "我的蓝色钢笔在盒子里。"},
+    {"en": "We live in a big city in China.", "zh": "我们住在中国的一座大城市。"}
+  ],
+  "juice": [
+    {"en": "I like cold orange juice in summer.", "zh": "夏天我喜欢喝冰凉的橙汁。"},
+    {"en": "The fresh apple juice is sweet.", "zh": "新鲜的苹果汁很甜。"}
+  ],
+  "keep": [
+    {"en": "Please keep your room clean and tidy.", "zh": "请保持你的房间干净整洁。"},
+    {"en": "I keep a diary in English every day.", "zh": "我每天用英语写日记。"}
+  ],
+  "learn": [
+    {"en": "We learn some new words today.", "zh": "我们今天学一些新单词。"},
+    {"en": "Young children learn very fast.", "zh": "小孩子学得很快。"}
+  ],
+  "leg": [
+    {"en": "The little table has four short legs.", "zh": "小桌子有四条短腿。"},
+    {"en": "My left leg hurts a little today.", "zh": "我的左腿今天有点疼。"}
+  ],
+  "like": [
+    {"en": "I like cold ice cream in summer.", "zh": "夏天我喜欢吃冰凉的冰淇淋。"},
+    {"en": "The little girl looks like her mum.", "zh": "这个小女孩长得像她妈妈。"}
+  ],
+  "lion": [
+    {"en": "The lion is the king of the animals.", "zh": "狮子是百兽之王。"},
+    {"en": "A strong lion sleeps under the big tree.", "zh": "一只强壮的狮子在大树下睡觉。"}
+  ],
+  "listen": [
+    {"en": "Please listen to the teacher carefully.", "zh": "请认真听老师讲课。"},
+    {"en": "I listen to soft music before bed.", "zh": "我睡前听轻柔的音乐。"}
+  ]
+}

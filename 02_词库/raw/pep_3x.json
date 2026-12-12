@@ -1,0 +1,39 @@
+{
+  "textbook": "pep",
+  "code": "3x",
+  "grade": 3,
+  "volume": "下",
+  "source_note": "依据新版教材 Appendix 2 单元词汇表（官方附录）核对，含拼写/音标/释义/页码",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Meeting new people",
+      "words": ["where", "from", "about", "today", "teacher", "student", "after", "who", "girl", "neighbour", "boy", "woman", "man", "Mr", "classmate", "he", "English", "she", "very", "UK", "China", "Canada", "USA"]
+    },
+    {
+      "unit": 2,
+      "title": "Expressing yourself",
+      "words": ["has", "long", "body", "short", "leg", "right", "fat", "thin", "slow", "love", "tail", "bye", "her", "gift", "picture", "card", "sing", "dance", "face", "all", "so", "talk", "song", "or", "much"]
+    },
+    {
+      "unit": 3,
+      "title": "Learning better",
+      "words": ["eraser", "find", "ruler", "pen", "pencil", "book", "bag", "paper", "these", "see", "smell", "taste", "hear", "touch", "sense", "learn", "nose", "tongue", "class", "computer"]
+    },
+    {
+      "unit": 4,
+      "title": "Healthy food",
+      "words": ["breakfast", "time", "bread", "egg", "milk", "noodle", "juice", "rice", "meat", "vegetable", "healthy", "plate", "soup", "fruit", "colourful", "candy", "yummy"]
+    },
+    {
+      "unit": 5,
+      "title": "Old toys",
+      "words": ["at", "home", "boat", "cool", "keep", "ball", "doll", "car", "on", "shelf", "in", "box", "now", "cap", "map", "under", "still", "put"]
+    },
+    {
+      "unit": 6,
+      "title": "Numbers in life",
+      "words": ["fifteen", "twelve", "fourteen", "thirteen", "eleven", "choose", "twenty", "seventeen", "sixteen", "eighteen", "nineteen", "save", "spend", "piggy bank", "pay", "back"]
+    }
+  ]
+}

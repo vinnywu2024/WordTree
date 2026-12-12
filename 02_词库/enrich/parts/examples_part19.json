@@ -1,0 +1,82 @@
+{
+  "sad": [
+    {"en": "She feels sad at the bad news.", "zh": "听到坏消息她感到难过。"},
+    {"en": "Do not be sad, everything is fine.", "zh": "别难过，一切都好。"}
+  ],
+  "saturday": [
+    {"en": "We play games in the park on Saturday.", "zh": "星期六我们在公园玩游戏。"},
+    {"en": "There is no school on Saturday.", "zh": "星期六不用上学。"}
+  ],
+  "science": [
+    {"en": "I like the science class very much.", "zh": "我很喜欢科学课。"},
+    {"en": "We do fun experiments in science.", "zh": "科学课上我们做有趣的实验。"}
+  ],
+  "seafood": [
+    {"en": "We eat fresh seafood near the sea.", "zh": "我们在海边吃新鲜海鲜。"},
+    {"en": "Fish and shrimp are tasty seafood.", "zh": "鱼和虾是美味的海鲜。"}
+  ],
+  "season": [
+    {"en": "There are four seasons in a year.", "zh": "一年有四个季节。"},
+    {"en": "Cool autumn is my favourite season.", "zh": "凉爽的秋天是我最喜欢的季节。"}
+  ],
+  "seed": [
+    {"en": "The little seed grows into a plant.", "zh": "小小的种子长成一株植物。"},
+    {"en": "We plant seeds in the warm spring.", "zh": "我们在温暖的春天播种。"}
+  ],
+  "ship": [
+    {"en": "The big ship sails far on the sea.", "zh": "大船在海上远航。"},
+    {"en": "There is a white ship near the port.", "zh": "港口附近有一艘白色的船。"}
+  ],
+  "should": [
+    {"en": "You should wash your hands before meals.", "zh": "你应该饭前洗手。"},
+    {"en": "We should help each other at school.", "zh": "在学校我们应该互相帮助。"}
+  ],
+  "show": [
+    {"en": "Let me show you my new photos.", "zh": "我给你看看我的新照片。"},
+    {"en": "Please show me the way to the bank.", "zh": "请给我指一下去银行的路。"}
+  ],
+  "snowman": [
+    {"en": "We make a big snowman in cold winter.", "zh": "寒冷的冬天我们堆大雪人。"},
+    {"en": "The little snowman has a red nose.", "zh": "小雪人有一个红鼻子。"}
+  ],
+  "sometimes": [
+    {"en": "I sometimes walk to school with friends.", "zh": "我有时和朋友走路去上学。"},
+    {"en": "Sometimes we eat dinner out together.", "zh": "我们有时一起出去吃晚饭。"}
+  ],
+  "star": [
+    {"en": "Bright little stars shine at night.", "zh": "明亮的小星星在夜晚闪烁。"},
+    {"en": "There are many stars in the clear sky.", "zh": "晴朗的天空中有许多星星。"}
+  ],
+  "start": [
+    {"en": "Our English class starts at nine.", "zh": "我们的英语课九点开始。"},
+    {"en": "Let us start the fun word game.", "zh": "我们开始有趣的单词游戏吧。"}
+  ],
+  "stay": [
+    {"en": "We stay at home on cold rainy days.", "zh": "寒冷的下雨天我们待在家里。"},
+    {"en": "I stay with my grandma on Sunday.", "zh": "星期天我陪奶奶。"}
+  ],
+  "stem": [
+    {"en": "The green stem holds up the leaves.", "zh": "绿色的茎支撑着叶子。"},
+    {"en": "Water moves up through the long stem.", "zh": "水沿着长长的茎向上输送。"}
+  ],
+  "stone": [
+    {"en": "The grey stone is hard and round.", "zh": "灰色的石头又硬又圆。"},
+    {"en": "There are many small stones on the road.", "zh": "路上有许多小石子。"}
+  ],
+  "straight": [
+    {"en": "Please draw a straight line on the paper.", "zh": "请在纸上画一条直线。"},
+    {"en": "Go straight and then turn left.", "zh": "直走，然后左转。"}
+  ],
+  "street": [
+    {"en": "There are little shops along the street.", "zh": "沿街有许多小商店。"},
+    {"en": "The busy street is full of people.", "zh": "繁忙的街道上挤满了人。"}
+  ],
+  "subject": [
+    {"en": "English is my favourite school subject.", "zh": "英语是我最喜欢的学校科目。"},
+    {"en": "How many subjects do you have this term?", "zh": "这学期你有多少门科目？"}
+  ],
+  "suggest": [
+    {"en": "I suggest we take a short rest.", "zh": "我建议我们短暂休息一下。"},
+    {"en": "What do you suggest for the weekend?", "zh": "周末你有什么建议？"}
+  ]
+}

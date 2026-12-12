@@ -1,0 +1,122 @@
+{
+  "a box of": [
+    {"en": "I have a box of new crayons.", "zh": "我有一盒新蜡笔。"},
+    {"en": "There is a box of red apples on the floor.", "zh": "地板上有一箱红苹果。"}
+  ],
+  "a lot of": [
+    {"en": "There are a lot of books in the library.", "zh": "图书馆里有很多书。"},
+    {"en": "I drink a lot of water after running.", "zh": "跑步后我喝很多水。"}
+  ],
+  "afternoon": [
+    {"en": "We have an art class in the afternoon.", "zh": "我们下午有一节美术课。"},
+    {"en": "Good afternoon, boys and girls.", "zh": "孩子们，下午好。"}
+  ],
+  "also": [
+    {"en": "I also like playing basketball.", "zh": "我也喜欢打篮球。"},
+    {"en": "She is also my best friend.", "zh": "她也是我最好的朋友。"}
+  ],
+  "always": [
+    {"en": "He always gets up early in the morning.", "zh": "他早上总是早起。"},
+    {"en": "Mum always makes a nice breakfast.", "zh": "妈妈总是做好吃的早餐。"}
+  ],
+  "any": [
+    {"en": "Do you have any questions today?", "zh": "你今天有什么问题吗？"},
+    {"en": "There isn't any milk in the fridge.", "zh": "冰箱里没有牛奶了。"}
+  ],
+  "art": [
+    {"en": "I like the art class very much.", "zh": "我很喜欢美术课。"},
+    {"en": "She draws beautiful pictures in art.", "zh": "她美术课上画的画很美。"}
+  ],
+  "autumn": [
+    {"en": "The leaves turn yellow in autumn.", "zh": "秋天树叶变黄。"},
+    {"en": "We pick fresh apples in autumn.", "zh": "我们秋天摘新鲜苹果。"}
+  ],
+  "basketball": [
+    {"en": "They play basketball together after school.", "zh": "他们放学后一起打篮球。"},
+    {"en": "Basketball is my favourite sport.", "zh": "篮球是我最喜欢的运动。"}
+  ],
+  "bathroom": [
+    {"en": "The bathroom is clean and bright.", "zh": "浴室干净又明亮。"},
+    {"en": "She is washing her hands in the bathroom.", "zh": "她正在浴室里洗手。"}
+  ],
+  "beautiful": [
+    {"en": "What a beautiful pink flower!", "zh": "多美的粉色花朵！"},
+    {"en": "The park looks beautiful in spring.", "zh": "春天公园看起来很美。"}
+  ],
+  "bedroom": [
+    {"en": "My bedroom is small but tidy.", "zh": "我的卧室小但很整洁。"},
+    {"en": "There is a big bed in my bedroom.", "zh": "我卧室里有一张大床。"}
+  ],
+  "bee": [
+    {"en": "A busy bee makes sweet honey.", "zh": "忙碌的蜜蜂酿出甜甜的蜜。"},
+    {"en": "Bees fly from flower to flower.", "zh": "蜜蜂在花朵之间飞舞。"}
+  ],
+  "best": [
+    {"en": "Lucy is my best friend at school.", "zh": "露西是我在学校最好的朋友。"},
+    {"en": "I like English best of all the subjects.", "zh": "所有科目中我最喜欢英语。"}
+  ],
+  "both": [
+    {"en": "Both boys are good students.", "zh": "两个男孩都是好学生。"},
+    {"en": "We both like the same English song.", "zh": "我们俩都喜欢同一首英文歌。"}
+  ],
+  "bowl": [
+    {"en": "There is a bowl of hot rice on the table.", "zh": "桌上有一碗热米饭。"},
+    {"en": "Please wash your bowl after dinner.", "zh": "晚饭后请洗你的碗。"}
+  ],
+  "bus": [
+    {"en": "I go to school by bus every day.", "zh": "我每天坐公交车上学。"},
+    {"en": "The yellow school bus comes at eight.", "zh": "黄色校车八点来。"}
+  ],
+  "busy": [
+    {"en": "My parents are very busy today.", "zh": "我父母今天很忙。"},
+    {"en": "The kitchen is busy in the morning.", "zh": "早上厨房很忙碌。"}
+  ],
+  "buy": [
+    {"en": "Let us buy some fresh fruit.", "zh": "我们买些新鲜水果吧。"},
+    {"en": "I buy a small gift for my sister.", "zh": "我给妹妹买一份小礼物。"}
+  ],
+  "carrot": [
+    {"en": "The white rabbits like carrots.", "zh": "白兔喜欢吃胡萝卜。"},
+    {"en": "A bowl of carrot soup is healthy.", "zh": "一碗胡萝卜汤很健康。"}
+  ],
+  "chair": [
+    {"en": "Please sit on the soft chair.", "zh": "请坐在柔软的椅子上。"},
+    {"en": "There is a blue bag on the chair.", "zh": "椅子上有一个蓝色的书包。"}
+  ],
+  "cheap": [
+    {"en": "This little pen is cheap and nice.", "zh": "这支小钢笔又便宜又好用。"},
+    {"en": "Apples are cheap in late autumn.", "zh": "深秋苹果很便宜。"}
+  ],
+  "chicken": [
+    {"en": "We have chicken and rice for lunch.", "zh": "我们午饭吃鸡肉和米饭。"},
+    {"en": "The little yellow chicken is cute.", "zh": "黄色的小鸡很可爱。"}
+  ],
+  "child": [
+    {"en": "The little child is reading a picture book.", "zh": "那个小孩正在看图画书。"},
+    {"en": "Many children play in the park.", "zh": "许多孩子在公园里玩。"}
+  ],
+  "chinese": [
+    {"en": "I speak Chinese at home with my family.", "zh": "我在家和家人说中文。"},
+    {"en": "Our Chinese teacher is very kind.", "zh": "我们的语文老师很和蔼。"}
+  ],
+  "chopsticks": [
+    {"en": "We eat hot noodles with chopsticks.", "zh": "我们用筷子吃热面条。"},
+    {"en": "Can you use chopsticks well?", "zh": "你筷子用得好吗？"}
+  ],
+  "chore": [
+    {"en": "I do small chores at home on weekends.", "zh": "我周末在家做些小家务。"},
+    {"en": "Feeding the pet dog is my chore.", "zh": "喂宠物狗是我的家务。"}
+  ],
+  "classroom": [
+    {"en": "Our classroom is bright and clean.", "zh": "我们的教室明亮又干净。"},
+    {"en": "There are many desks in the classroom.", "zh": "教室里有很多桌子。"}
+  ],
+  "clean": [
+    {"en": "Please keep our classroom clean.", "zh": "请保持我们的教室干净。"},
+    {"en": "I clean my desk after class.", "zh": "下课后我擦干净书桌。"}
+  ],
+  "cleaner": [
+    {"en": "The street cleaner works very hard.", "zh": "环卫工人工作很辛苦。"},
+    {"en": "A cleaner keeps our school tidy.", "zh": "清洁工让我们的学校保持整洁。"}
+  ]
+}

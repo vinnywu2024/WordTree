@@ -1,0 +1,134 @@
+{
+  "quiet": [
+    {"en": "Please be quiet in the reading room.", "zh": "在阅览室请保持安静。"},
+    {"en": "The baby sleeps in a quiet room.", "zh": "宝宝在安静的房间里睡觉。"}
+  ],
+  "rainy": [
+    {"en": "We stay at home on rainy days.", "zh": "下雨天我们待在家里。"},
+    {"en": "Take an umbrella on a rainy day.", "zh": "下雨天带上一把伞。"}
+  ],
+  "read": [
+    {"en": "I read a short story before bed.", "zh": "我睡前读一个短故事。"},
+    {"en": "She reads English words every morning.", "zh": "她每天早上读英语单词。"}
+  ],
+  "ready": [
+    {"en": "Our warm breakfast is ready.", "zh": "我们热乎乎的早餐准备好了。"},
+    {"en": "Are you ready for the English class?", "zh": "你准备好上英语课了吗？"}
+  ],
+  "room": [
+    {"en": "My little room is clean and tidy.", "zh": "我的小房间干净又整洁。"},
+    {"en": "There are four rooms in our house.", "zh": "我们家有四个房间。"}
+  ],
+  "rule": [
+    {"en": "We follow the school rules every day.", "zh": "我们每天遵守校规。"},
+    {"en": "Washing hands is a good rule.", "zh": "洗手是一条好规矩。"}
+  ],
+  "run": [
+    {"en": "I run in the park every morning.", "zh": "我每天早上在公园跑步。"},
+    {"en": "The little dog runs after the cat.", "zh": "小狗追着猫跑。"}
+  ],
+  "safe": [
+    {"en": "Wear a helmet to keep safe.", "zh": "戴上头盔以保证安全。"},
+    {"en": "The children are safe at home.", "zh": "孩子们在家很安全。"}
+  ],
+  "salad": [
+    {"en": "I like fresh vegetable salad.", "zh": "我喜欢新鲜的蔬菜沙拉。"},
+    {"en": "The cold fruit salad is sweet.", "zh": "冰凉的水果沙拉很甜。"}
+  ],
+  "set the table": [
+    {"en": "I help set the table for dinner.", "zh": "我帮忙摆餐具准备晚饭。"},
+    {"en": "Set the table with plates and forks.", "zh": "摆好盘子和叉子。"}
+  ],
+  "sheep": [
+    {"en": "The white sheep eats green grass.", "zh": "白色的绵羊吃青草。"},
+    {"en": "There are many sheep on the hill.", "zh": "小山上有很多绵羊。"}
+  ],
+  "shirt": [
+    {"en": "He wears a clean white shirt.", "zh": "他穿着一件干净的白衬衫。"},
+    {"en": "This blue shirt is just his size.", "zh": "这件蓝衬衫正合他的尺寸。"}
+  ],
+  "shoe": [
+    {"en": "My new sports shoes are black.", "zh": "我的新运动鞋是黑色的。"},
+    {"en": "Please put on your shoes now.", "zh": "现在请穿上你的鞋。"}
+  ],
+  "shop": [
+    {"en": "There is a small toy shop near here.", "zh": "附近有一家小玩具店。"},
+    {"en": "We buy gifts in the little shop.", "zh": "我们在小店里买礼物。"}
+  ],
+  "shorts": [
+    {"en": "He wears blue shorts in hot summer.", "zh": "炎热的夏天他穿蓝短裤。"},
+    {"en": "These old shorts are too small.", "zh": "这条旧短裤太小了。"}
+  ],
+  "size": [
+    {"en": "What size shoes do you wear?", "zh": "你穿多大号的鞋？"},
+    {"en": "The two boxes are the same size.", "zh": "这两个盒子大小一样。"}
+  ],
+  "sleep": [
+    {"en": "I sleep for eight hours every night.", "zh": "我每晚睡八个小时。"},
+    {"en": "The fat cat sleeps on the sofa.", "zh": "胖猫在沙发上睡觉。"}
+  ],
+  "snowy": [
+    {"en": "It is very cold on snowy days.", "zh": "下雪天天气很冷。"},
+    {"en": "We make a snowman on snowy days.", "zh": "下雪天我们堆雪人。"}
+  ],
+  "sock": [
+    {"en": "I have a pair of warm red socks.", "zh": "我有一双暖和的红袜子。"},
+    {"en": "These soft socks feel nice.", "zh": "这些柔软的袜子很舒服。"}
+  ],
+  "sorry": [
+    {"en": "I'm sorry that I am late.", "zh": "对不起，我迟到了。"},
+    {"en": "Please say sorry to your friend.", "zh": "请向你的朋友道歉。"}
+  ],
+  "spoon": [
+    {"en": "I eat the hot soup with a spoon.", "zh": "我用勺子喝热汤。"},
+    {"en": "The clean spoon is on the plate.", "zh": "干净的勺子在盘子上。"}
+  ],
+  "sport": [
+    {"en": "Football is my favourite sport.", "zh": "足球是我最喜欢的运动。"},
+    {"en": "We play sports together after school.", "zh": "放学后我们一起做运动。"}
+  ],
+  "spring": [
+    {"en": "Pretty flowers come out in spring.", "zh": "美丽的花儿在春天开放。"},
+    {"en": "The weather is warm in spring.", "zh": "春天天气暖和。"}
+  ],
+  "stop": [
+    {"en": "Please stop talking and listen.", "zh": "请停止说话，认真听。"},
+    {"en": "The yellow bus stops at our school.", "zh": "黄色公交车在我们学校停下。"}
+  ],
+  "story": [
+    {"en": "Grandma tells us a funny story.", "zh": "奶奶给我们讲一个有趣的故事。"},
+    {"en": "This story is about a clever fox.", "zh": "这个故事讲一只聪明的狐狸。"}
+  ],
+  "strong": [
+    {"en": "The strong boy carries the big box.", "zh": "强壮的男孩搬起大箱子。"},
+    {"en": "My father is tall and strong.", "zh": "我爸爸又高又壮。"}
+  ],
+  "study": [
+    {"en": "I study quietly in my bedroom.", "zh": "我在卧室里安静地学习。"},
+    {"en": "We study English and maths at school.", "zh": "我们在学校学英语和数学。"}
+  ],
+  "summer": [
+    {"en": "We swim in the river in summer.", "zh": "夏天我们在河里游泳。"},
+    {"en": "The hot summer is coming.", "zh": "炎热的夏天就要来了。"}
+  ],
+  "sunglasses": [
+    {"en": "She wears dark sunglasses in summer.", "zh": "夏天她戴着深色墨镜。"},
+    {"en": "My new sunglasses look cool.", "zh": "我的新墨镜看起来很酷。"}
+  ],
+  "sunny": [
+    {"en": "It is a warm sunny day today.", "zh": "今天是个温暖的晴天。"},
+    {"en": "We play outside on sunny days.", "zh": "晴天我们在外面玩。"}
+  ],
+  "supermarket": [
+    {"en": "Mum buys fresh food at the supermarket.", "zh": "妈妈在超市买新鲜食物。"},
+    {"en": "A big supermarket is near my home.", "zh": "我家附近有一家大超市。"}
+  ],
+  "sweater": [
+    {"en": "She wears a warm wool sweater.", "zh": "她穿着一件暖和的羊毛衫。"},
+    {"en": "This red sweater is really pretty.", "zh": "这件红毛衣真漂亮。"}
+  ],
+  "sweep": [
+    {"en": "I sweep the floor after dinner.", "zh": "我晚饭后扫地。"},
+    {"en": "She sweeps the kitchen floor every day.", "zh": "她每天扫厨房的地板。"}
+  ]
+}

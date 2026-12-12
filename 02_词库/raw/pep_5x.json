@@ -1,0 +1,39 @@
+{
+  "textbook": "pep",
+  "code": "5x",
+  "grade": 5,
+  "volume": "下",
+  "source_note": "依据新版教材单元词汇表与官方配套资源多源交叉核对（事实层）",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Following the rules",
+      "words": ["rule", "quiet", "loud", "wait", "line", "turn", "push", "walk", "run", "talk", "keep", "clean", "late", "must", "should"]
+    },
+    {
+      "unit": 2,
+      "title": "Our community",
+      "words": ["community", "hospital", "cinema", "bookstore", "supermarket", "park", "library", "bank", "post office", "police station", "street", "crossing", "straight", "left", "right"]
+    },
+    {
+      "unit": 3,
+      "title": "Life in different seasons",
+      "words": ["season", "spring", "summer", "autumn", "winter", "warm", "hot", "cool", "cold", "plant", "swim", "pick", "snowman", "leaf", "flower"]
+    },
+    {
+      "unit": 4,
+      "title": "My hometown",
+      "words": ["hometown", "village", "city", "house", "building", "river", "lake", "mountain", "hill", "tree", "bridge", "road", "beautiful", "quiet", "busy"]
+    },
+    {
+      "unit": 5,
+      "title": "Travelling around",
+      "words": ["early", "bike", "foot", "plane", "ship", "hurt", "wish", "travel", "underground", "environment", "tip", "health", "carry", "finally", "suggest", "everyday"]
+    },
+    {
+      "unit": 6,
+      "title": "Making a travel plan",
+      "words": ["plan", "information", "magazine", "northeast", "building", "palace", "stone", "last", "internet", "seafood", "maybe", "join", "hill", "explore", "culture", "hot pot", "tour", "local", "history", "app"]
+    }
+  ]
+}

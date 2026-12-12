@@ -1,0 +1,142 @@
+{
+  "take": [
+    {"en": "Please take your school bag with you.", "zh": "请带上你的书包。"},
+    {"en": "It takes an hour to walk there.", "zh": "走到那里要花一个小时。"}
+  ],
+  "take a walk": [
+    {"en": "We take a walk together after dinner.", "zh": "晚饭后我们一起散步。"},
+    {"en": "Let us take a walk in the quiet park.", "zh": "我们在安静的公园散步吧。"}
+  ],
+  "there": [
+    {"en": "There is a new book on the desk.", "zh": "书桌上有一本新书。"},
+    {"en": "How many students are there in class?", "zh": "班里有多少名学生？"}
+  ],
+  "think": [
+    {"en": "I think English is great fun.", "zh": "我觉得英语很有趣。"},
+    {"en": "Let me think for a minute.", "zh": "让我想一会儿。"}
+  ],
+  "those": [
+    {"en": "Those red apples taste sweet.", "zh": "那些红苹果尝起来很甜。"},
+    {"en": "What are those over there?", "zh": "那边那些是什么？"}
+  ],
+  "tidy": [
+    {"en": "Please keep your bedroom tidy.", "zh": "请保持你的卧室整洁。"},
+    {"en": "I tidy my desk after every class.", "zh": "每节课后我整理书桌。"}
+  ],
+  "tired": [
+    {"en": "I feel tired after the long walk.", "zh": "走了很久后我感到累。"},
+    {"en": "The tired boy goes to bed early.", "zh": "累了的男孩早早地上床。"}
+  ],
+  "together": [
+    {"en": "Let us read the new words together.", "zh": "我们一起读新单词吧。"},
+    {"en": "We work together as a happy team.", "zh": "我们作为快乐的团队一起合作。"}
+  ],
+  "toilet": [
+    {"en": "Where is the nearest toilet?", "zh": "最近的厕所在哪里？"},
+    {"en": "The school toilet is clean now.", "zh": "学校的厕所现在很干净。"}
+  ],
+  "tomato": [
+    {"en": "I like hot tomato noodles.", "zh": "我喜欢热腾腾的西红柿面。"},
+    {"en": "The red tomatoes in the salad are fresh.", "zh": "沙拉里的红西红柿很新鲜。"}
+  ],
+  "trousers": [
+    {"en": "He wears a pair of black trousers.", "zh": "他穿着一条黑裤子。"},
+    {"en": "These long trousers are his size.", "zh": "这条长裤合他的尺寸。"}
+  ],
+  "try on": [
+    {"en": "Can I try on this blue jacket?", "zh": "我能试穿这件蓝夹克吗？"},
+    {"en": "Try on the new shoes, please.", "zh": "请试穿这双新鞋。"}
+  ],
+  "turn off": [
+    {"en": "Please turn off the bright light.", "zh": "请关掉明亮的灯。"},
+    {"en": "Turn off the fan when you leave.", "zh": "你离开时把风扇关掉。"}
+  ],
+  "understand": [
+    {"en": "I understand the short story now.", "zh": "我现在懂这个短故事了。"},
+    {"en": "Do you understand the new word?", "zh": "你理解这个新单词了吗？"}
+  ],
+  "walk": [
+    {"en": "I walk to school with my friend.", "zh": "我和朋友一起走路去上学。"},
+    {"en": "We walk slowly in the park.", "zh": "我们在公园里慢慢散步。"}
+  ],
+  "wall": [
+    {"en": "There is a round clock on the wall.", "zh": "墙上有一个圆时钟。"},
+    {"en": "The clean white wall looks nice.", "zh": "干净的白墙很好看。"}
+  ],
+  "want": [
+    {"en": "I want a glass of warm water.", "zh": "我想要一杯温水。"},
+    {"en": "What do you want to eat for lunch?", "zh": "你午饭想吃什么？"}
+  ],
+  "warm": [
+    {"en": "The weather is warm in spring.", "zh": "春天天气暖和。"},
+    {"en": "Keep your hands warm in winter.", "zh": "冬天让你的手保持暖和。"}
+  ],
+  "wash": [
+    {"en": "I wash my hands before every meal.", "zh": "我每顿饭前洗手。"},
+    {"en": "Please wash the bowls after dinner.", "zh": "晚饭后请洗碗。"}
+  ],
+  "waste": [
+    {"en": "Do not waste clean water.", "zh": "不要浪费干净的水。"},
+    {"en": "It is wrong to waste good food.", "zh": "浪费好食物是不对的。"}
+  ],
+  "watch tv": [
+    {"en": "I watch TV after I finish homework.", "zh": "我做完作业后看电视。"},
+    {"en": "Do not watch TV for too long.", "zh": "不要看太久电视。"}
+  ],
+  "wear": [
+    {"en": "She wears a pretty pink dress.", "zh": "她穿着一条漂亮的粉裙子。"},
+    {"en": "He wears a blue cap today.", "zh": "他今天戴着一顶蓝帽子。"}
+  ],
+  "week": [
+    {"en": "There are seven days in a week.", "zh": "一周有七天。"},
+    {"en": "See you at school next week.", "zh": "下周学校见。"}
+  ],
+  "wet": [
+    {"en": "The ground is wet after the rain.", "zh": "雨后地面湿漉漉的。"},
+    {"en": "Do not get your new shoes wet.", "zh": "别把你的新鞋弄湿。"}
+  ],
+  "when": [
+    {"en": "When do you usually get up?", "zh": "你通常什么时候起床？"},
+    {"en": "Tell me when you are ready.", "zh": "你准备好时告诉我。"}
+  ],
+  "which": [
+    {"en": "Which story book do you like?", "zh": "你喜欢哪本故事书？"},
+    {"en": "Which colour is your favourite?", "zh": "你最喜欢哪个颜色？"}
+  ],
+  "whose": [
+    {"en": "Whose blue bag is this?", "zh": "这是谁的蓝书包？"},
+    {"en": "Whose pen is on the desk?", "zh": "书桌上的钢笔是谁的？"}
+  ],
+  "why": [
+    {"en": "Why are you late for class?", "zh": "你为什么上课迟到？"},
+    {"en": "Tell me why you like English.", "zh": "告诉我你为什么喜欢英语。"}
+  ],
+  "window": [
+    {"en": "Please open the window for fresh air.", "zh": "请打开窗户透透气。"},
+    {"en": "The cat looks out of the window.", "zh": "猫看着窗外。"}
+  ],
+  "windy": [
+    {"en": "It is windy and cool today.", "zh": "今天刮风又凉爽。"},
+    {"en": "On windy days, the leaves fly around.", "zh": "刮风天叶子四处飞舞。"}
+  ],
+  "winter": [
+    {"en": "It often snows in cold winter.", "zh": "寒冷的冬天常下雪。"},
+    {"en": "We wear warm coats in winter.", "zh": "冬天我们穿暖和的外套。"}
+  ],
+  "word": [
+    {"en": "This little word is easy to learn.", "zh": "这个小单词很容易学。"},
+    {"en": "Write the new words twice, please.", "zh": "请把新单词写两遍。"}
+  ],
+  "work": [
+    {"en": "My father works in a big hospital.", "zh": "我爸爸在一家大医院工作。"},
+    {"en": "Hard work brings good results.", "zh": "努力会带来好结果。"}
+  ],
+  "workbook": [
+    {"en": "Open your workbook at page five.", "zh": "把你的练习册翻到第五页。"},
+    {"en": "I write new words in my English workbook.", "zh": "我在英语练习册上写新单词。"}
+  ],
+  "worker": [
+    {"en": "The busy worker builds tall houses.", "zh": "忙碌的工人盖高楼。"},
+    {"en": "There are many workers in the factory.", "zh": "工厂里有很多工人。"}
+  ]
+}

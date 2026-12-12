@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#4f7cff" />
+  <title>WordTree 单词学习卡</title>
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+
+  <!-- iOS 添加到主屏幕 -->
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="WordTree" />
+
+  <link rel="stylesheet" href="css/style.css?v=5" />
+</head>
+<body>
+  <nav class="tabbar">
+    <button class="tab active" type="button" data-view="learn">📖 学习</button>
+    <button class="tab" type="button" data-view="quiz">✏️ 测试</button>
+    <button class="tab" type="button" data-view="review">🔁 复习 <span class="tab-badge" id="dueBadge"></span></button>
+    <button class="tab" type="button" data-view="stats">📊 统计</button>
+  </nav>
+
+  <main class="app view" id="viewLearn">
+    <header class="topbar">
+      <button id="prevBtn" class="nav-btn" type="button">‹ 上一个</button>
+      <div class="progress"><span id="wordIndex">1</span> / <span id="wordTotal">2</span></div>
+      <button id="nextBtn" class="nav-btn" type="button">下一个 ›</button>
+    </header>
+
+    <div class="settings-row">
+      <div class="setting-item">
+        <label for="voicePackSelect">语音包</label>
+        <select id="voicePackSelect">
+          <option value="aria">Edge Aria（在线）</option>
+          <option value="edge">Edge 安娜（在线）</option>
+          <option value="kokoro">Kokoro Alloy（离线）</option>
+        </select>
+      </div>
+      <div class="setting-item">
+        <label for="progressSelect">学习进度</label>
+        <select id="progressSelect">
+          <option value="0">三年级上</option>
+          <option value="1">三年级下</option>
+          <option value="2">四年级上</option>
+          <option value="3">四年级下</option>
+          <option value="4" selected>五年级上</option>
+          <option value="5">五年级下</option>
+        </select>
+      </div>
+      <div class="setting-item">
+        <label for="orderSelect">学习顺序</label>
+        <select id="orderSelect">
+          <option value="alpha">按字母序</option>
+          <option value="book">按教材单元</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="nav-open-btn" id="navToggleBtn" type="button">📋 单词导航（按字母/单元快速选单词）</button>
+
+    <section class="card" id="card">
+      <div class="emoji" id="wordEmoji">🥟</div>
+      <h1 class="word" id="wordText">dumpling</h1>
+      <div class="phonetic" id="wordPhonetic">/ˈdʌmplɪŋ/</div>
+      <div class="meaning" id="wordMeaning">n. 饺子</div>
+      <div class="topic-tags" id="topicTags"></div>
+      <div class="spell" id="spellArea" aria-label="字母拼读"></div>
+      <div class="stage-tip" id="stageTip">点击下方按钮开始</div>
+    </section>
+
+    <section class="controls">
+      <button id="playBtn" class="primary-btn" type="button">▶ 播放</button>
+      <button id="stopBtn" class="ghost-btn" type="button">■ 停止</button>
+    </section>
+
+    <section class="examples" id="examplesArea">
+      <h2>例句</h2>
+      <div class="example-item" id="example0">
+        <p class="en"></p>
+        <p class="zh"></p>
+      </div>
+      <div class="example-item" id="example1">
+        <p class="en"></p>
+        <p class="zh"></p>
+      </div>
+    </section>
+
+    <section class="relations">
+      <h2>知识树</h2>
+      <div class="rel-group">
+        <h3>🔊 发音</h3>
+        <div class="chips" id="soundChips"></div>
+      </div>
+      <div class="rel-group">
+        <h3>📚 主题</h3>
+        <div class="chips" id="topicChips"></div>
+      </div>
+      <div class="rel-group">
+        <h3>🌿 词形</h3>
+        <div class="chips" id="morphChips"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 测试视图 -->
+  <section class="view hidden" id="viewQuiz">
+    <div class="quiz-panel" id="quizStart">
+      <h2>单词测试</h2>
+      <p class="quiz-desc" id="quizPoolInfo"></p>
+      <ul class="quiz-meta">
+        <li>题型：看英选义 · 看义选英 · 听音选词 · 字母拼写</li>
+        <li>题量：每次 20 题（词不足时按实际数量）</li>
+        <li>范围：当前进度内已学单词，随机出题</li>
+      </ul>
+      <button class="primary-btn" id="startQuizBtn" type="button">开始测试</button>
+    </div>
+
+    <div class="quiz-panel hidden" id="quizDoing">
+      <div class="quiz-progress">
+        <span id="quizIndex">1</span> / <span id="quizTotal">20</span>
+        <span class="quiz-type" id="quizTypeLabel"></span>
+      </div>
+      <div class="quiz-question" id="quizQuestion"></div>
+      <div class="quiz-options" id="quizOptions"></div>
+      <div class="quiz-spell hidden" id="quizSpellBox">
+        <input type="text" id="quizSpellInput" autocomplete="off" autocapitalize="off"
+          autocorrect="off" spellcheck="false" placeholder="请输入单词" />
+        <button class="primary-btn" id="quizSpellSubmit" type="button">提交</button>
+      </div>
+      <div class="quiz-feedback" id="quizFeedback"></div>
+      <button class="ghost-btn hidden" id="quizNextBtn" type="button">下一题 ›</button>
+    </div>
+
+    <div class="quiz-panel hidden" id="quizResult">
+      <h2>测试结果</h2>
+      <p class="quiz-score" id="quizScore"></p>
+      <div class="quiz-summary" id="quizSummary"></div>
+      <div class="quiz-actions">
+        <button class="primary-btn" id="quizAgainBtn" type="button">再测一次</button>
+        <button class="ghost-btn" id="quizGoReviewBtn" type="button">去复习</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 复习视图（SRS + 复习队列） -->
+  <section class="view hidden" id="viewReview">
+    <div class="review-panel" id="reviewStart">
+      <h2>间隔复习</h2>
+      <p class="review-due-info" id="dueInfo"></p>
+      <button class="primary-btn" id="startReviewBtn" type="button">开始复习</button>
+
+      <div class="review-toolbar">
+        <span id="reviewCountInfo"></span>
+        <button class="ghost-btn small" id="reviewClearBtn" type="button">清空队列</button>
+      </div>
+      <div class="review-list" id="reviewList"></div>
+    </div>
+
+    <div class="review-panel hidden" id="reviewDoing">
+      <div class="review-progress"><span id="revIndex">1</span> / <span id="revTotal">1</span></div>
+      <div class="rev-front">
+        <div class="q-big" id="revWord"></div>
+        <button class="speak-mini" id="revSpeak" type="button">🔊</button>
+      </div>
+      <button class="ghost-btn" id="revealBtn" type="button">显示答案</button>
+      <div class="rev-answer hidden" id="revAnswer">
+        <p class="rev-phonetic" id="revPhonetic"></p>
+        <p class="rev-meaning" id="revMeaning"></p>
+      </div>
+      <div class="rev-grade hidden" id="gradeBox">
+        <button class="grade-btn remember" id="rememberBtn" type="button">😊 记得</button>
+        <button class="grade-btn forget" id="forgetBtn" type="button">😣 不记得</button>
+      </div>
+    </div>
+
+    <div class="review-panel hidden" id="reviewDone">
+      <h2>复习完成</h2>
+      <p class="review-done-text" id="revDoneText"></p>
+      <button class="primary-btn" id="revDoneBtn" type="button">返回</button>
+    </div>
+  </section>
+
+  <!-- 统计视图 -->
+  <section class="view hidden" id="viewStats">
+    <div class="stats-panel">
+      <h2>学习统计</h2>
+      <div class="master-bar">
+        <div class="master-bar-fill" id="masterBarFill"></div>
+      </div>
+      <p class="master-bar-label" id="masterBarLabel"></p>
+      <div class="stat-grid" id="statGrid"></div>
+    </div>
+  </section>
+
+  <!-- 单词导航抽屉 -->
+  <div class="drawer-mask" id="drawerMask"></div>
+  <aside class="word-drawer" id="wordDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <span>选择单词</span>
+      <button class="drawer-close" id="drawerClose" type="button">✕</button>
+    </div>
+    <div class="drawer-search">
+      <input id="drawerSearch" type="search" placeholder="搜索英文或中文…" autocomplete="off" />
+    </div>
+    <div class="drawer-sort">
+      <button class="sort-btn active" data-sort="alpha" type="button">🔤 按字母</button>
+      <button class="sort-btn" data-sort="unit" type="button">📚 按单元</button>
+    </div>
+    <div class="drawer-list" id="drawerList"></div>
+  </aside>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js?v=7"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/review.js"></script>
+  <script src="js/sw-register.js?v=2"></script>
+</body>
+</html>

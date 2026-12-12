@@ -1,0 +1,39 @@
+{
+  "textbook": "pep",
+  "code": "4x",
+  "grade": 4,
+  "volume": "下",
+  "source_note": "依据新版教材单元词汇表与官方配套资源多源交叉核对（事实层）",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Class rules",
+      "words": ["late", "classroom", "turn off", "light", "desk", "chair", "door", "window", "fan", "sorry", "hurry", "class", "ready", "rule", "when", "music", "wall", "tidy", "newspaper", "understand", "hand out", "workbook"]
+    },
+    {
+      "unit": 2,
+      "title": "Family rules",
+      "words": ["homework", "living room", "word", "wash", "bedroom", "kitchen", "study", "bathroom", "watch TV", "first", "wet", "run", "safe", "helpful", "loud", "sleep", "think", "work", "hard", "follow", "feel"]
+    },
+    {
+      "unit": 3,
+      "title": "Time for school",
+      "words": ["dinner", "art", "lunch", "maths", "get up", "go to school", "go home", "go to bed", "over", "kid", "want", "clock", "just", "minute"]
+    },
+    {
+      "unit": 4,
+      "title": "Going shopping",
+      "words": ["trousers", "shorts", "jacket", "shirt", "expensive", "cheap", "shoe", "beautiful", "hat", "sunglasses", "pair", "clothes", "those", "dear", "take", "free", "large", "size", "list", "try on", "any"]
+    },
+    {
+      "unit": 5,
+      "title": "Farms and us",
+      "words": ["cow", "horse", "sheep", "pig", "chicken", "tomato", "carrot", "potato", "bee", "green bean", "mouse", "mice", "can", "a box of"]
+    },
+    {
+      "unit": 6,
+      "title": "From farm to table",
+      "words": ["feed", "pick", "milk", "knife", "fork", "chopsticks", "bowl", "spoon", "pass", "waste", "food", "delicious", "clear the table", "set the table", "supermarket", "herself", "week", "salad"]
+    }
+  ]
+}

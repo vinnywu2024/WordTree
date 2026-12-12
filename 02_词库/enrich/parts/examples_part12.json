@@ -1,0 +1,110 @@
+{
+  "living room": [
+    {"en": "We watch TV together in the living room.", "zh": "我们一起在客厅看电视。"},
+    {"en": "The living room is big and bright.", "zh": "客厅又大又明亮。"}
+  ],
+  "look after": [
+    {"en": "I look after my little sister at home.", "zh": "我在家照顾我的小妹妹。"},
+    {"en": "Please look after my dog for a day.", "zh": "请帮我照看一天狗。"}
+  ],
+  "loud": [
+    {"en": "The loud music hurts my ears.", "zh": "吵闹的音乐震得我耳朵疼。"},
+    {"en": "He reads the words in a loud voice.", "zh": "他大声读单词。"}
+  ],
+  "lunch": [
+    {"en": "We usually have lunch at twelve.", "zh": "我们通常十二点吃午饭。"},
+    {"en": "What do we have for lunch today?", "zh": "我们今天午饭吃什么？"}
+  ],
+  "maths": [
+    {"en": "I like our maths teacher very much.", "zh": "我很喜欢我们的数学老师。"},
+    {"en": "Maths is fun but sometimes hard.", "zh": "数学很有趣，但有时也难。"}
+  ],
+  "mice": [
+    {"en": "The clever cat catches little mice.", "zh": "聪明的猫捉小老鼠。"},
+    {"en": "Three grey mice run into the hole.", "zh": "三只灰老鼠跑进洞里。"}
+  ],
+  "minute": [
+    {"en": "Please wait here for a minute.", "zh": "请在这儿等一会儿。"},
+    {"en": "There are sixty minutes in an hour.", "zh": "一小时有六十分钟。"}
+  ],
+  "mouse": [
+    {"en": "A small grey mouse eats the cheese.", "zh": "一只灰色的小老鼠吃奶酪。"},
+    {"en": "I move the computer mouse with my hand.", "zh": "我用手移动电脑鼠标。"}
+  ],
+  "music": [
+    {"en": "I listen to soft music after school.", "zh": "放学后我听轻柔的音乐。"},
+    {"en": "She likes music and can sing well.", "zh": "她喜欢音乐，而且唱歌很好。"}
+  ],
+  "newspaper": [
+    {"en": "Grandpa reads a newspaper every morning.", "zh": "爷爷每天早上看报纸。"},
+    {"en": "An old newspaper is on the sofa.", "zh": "沙发上有一份旧报纸。"}
+  ],
+  "nurse": [
+    {"en": "The kind nurse helps the doctor.", "zh": "和蔼的护士协助医生。"},
+    {"en": "My aunt works as a children's nurse.", "zh": "我阿姨是一名儿科护士。"}
+  ],
+  "office worker": [
+    {"en": "Her mother is a busy office worker.", "zh": "她妈妈是一名忙碌的上班族。"},
+    {"en": "Office workers work in tall buildings.", "zh": "上班族在高楼里办公。"}
+  ],
+  "over": [
+    {"en": "The English class is over now.", "zh": "英语课现在结束了。"},
+    {"en": "The football game is over at five.", "zh": "足球赛五点结束。"}
+  ],
+  "pair": [
+    {"en": "I buy a pair of warm socks.", "zh": "我买了一双暖和的袜子。"},
+    {"en": "This pair of shoes is just right.", "zh": "这双鞋大小正合适。"}
+  ],
+  "park": [
+    {"en": "We take a walk in the park on Sunday.", "zh": "星期天我们在公园散步。"},
+    {"en": "There is a small lake in the park.", "zh": "公园里有一个小湖。"}
+  ],
+  "pass": [
+    {"en": "Please pass me the rice bowl.", "zh": "请把饭碗递给我。"},
+    {"en": "Pass the football to me quickly.", "zh": "快把足球传给我。"}
+  ],
+  "pe": [
+    {"en": "We have a PE class on Monday.", "zh": "我们星期一有体育课。"},
+    {"en": "PE is the favourite class of many kids.", "zh": "体育是许多孩子最喜欢的课。"}
+  ],
+  "people": [
+    {"en": "There are many people in the busy street.", "zh": "繁忙的街上有很多人。"},
+    {"en": "Young people here love sports.", "zh": "这里的年轻人热爱运动。"}
+  ],
+  "photo": [
+    {"en": "This is an old photo of my family.", "zh": "这是我家的一张旧照片。"},
+    {"en": "Let us take a photo under the tree.", "zh": "我们在树下拍张照吧。"}
+  ],
+  "pick": [
+    {"en": "We pick red apples in autumn.", "zh": "秋天我们摘红苹果。"},
+    {"en": "Please pick up the pen on the floor.", "zh": "请捡起地板上的钢笔。"}
+  ],
+  "pig": [
+    {"en": "The fat pink pig is sleeping.", "zh": "胖胖的粉猪正在睡觉。"},
+    {"en": "A little pig plays on the farm.", "zh": "一只小猪在农场玩耍。"}
+  ],
+  "place": [
+    {"en": "The library is a quiet place to read.", "zh": "图书馆是个安静读书的地方。"},
+    {"en": "Our school is a happy place.", "zh": "我们的学校是个快乐的地方。"}
+  ],
+  "play": [
+    {"en": "The children play games in the yard.", "zh": "孩子们在院子里玩游戏。"},
+    {"en": "Let us play after we finish homework.", "zh": "我们做完作业再玩吧。"}
+  ],
+  "playground": [
+    {"en": "We run and jump on the playground.", "zh": "我们在操场上跑跳。"},
+    {"en": "Many students are on the playground now.", "zh": "现在操场上有很多学生。"}
+  ],
+  "police": [
+    {"en": "You can call the police for help.", "zh": "你可以打电话找警察求助。"},
+    {"en": "The police work hard to keep us safe.", "zh": "警察努力保护我们的安全。"}
+  ],
+  "police officer": [
+    {"en": "My brave uncle is a police officer.", "zh": "我勇敢的叔叔是一名警察。"},
+    {"en": "The police officer helps the lost child.", "zh": "警察帮助迷路的孩子。"}
+  ],
+  "potato": [
+    {"en": "I like a bowl of hot potato soup.", "zh": "我喜欢喝一碗热土豆汤。"},
+    {"en": "There are many fresh potatoes in the box.", "zh": "箱子里有许多新鲜土豆。"}
+  ]
+}

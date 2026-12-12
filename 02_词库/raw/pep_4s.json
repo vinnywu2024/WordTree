@@ -1,0 +1,39 @@
+{
+  "textbook": "pep",
+  "code": "4s",
+  "grade": 4,
+  "volume": "上",
+  "source_note": "依据新版教材单元词汇表与官方配套资源多源交叉核对（事实层）",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Helping at home",
+      "words": ["PE", "job", "doctor", "farmer", "nurse", "worker", "office worker", "factory worker", "busy", "tired", "chore", "cook", "clean", "room", "also", "look after", "sweep", "floor", "together", "fun", "helpful", "people", "child"]
+    },
+    {
+      "unit": 2,
+      "title": "My friends",
+      "words": ["his", "strong", "hair", "kind", "quiet", "best", "read", "Chinese", "play", "game", "football", "both", "basketball", "always"]
+    },
+    {
+      "unit": 3,
+      "title": "Places we live in",
+      "words": ["afternoon", "there", "playground", "park", "over", "hospital", "shop", "toilet", "bus", "stop", "library", "sport", "walk", "take", "take a walk", "favourite", "place", "photo", "story", "buy"]
+    },
+    {
+      "unit": 4,
+      "title": "Helping in the community",
+      "words": ["firefighter", "why", "driver", "cleaner", "cook", "delivery worker", "police", "police officer", "a lot of", "those"]
+    },
+    {
+      "unit": 5,
+      "title": "The weather and us",
+      "words": ["sunny", "hot", "cold", "windy", "cloudy", "rainy", "snowy", "cool", "warm", "film", "fly"]
+    },
+    {
+      "unit": 6,
+      "title": "Changing for the seasons",
+      "words": ["sweater", "sock", "shirt", "coat", "dress", "winter", "spring", "summer", "autumn", "whose", "wear", "which"]
+    }
+  ]
+}

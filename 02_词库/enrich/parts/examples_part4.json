@@ -1,0 +1,110 @@
+{
+  "save": [
+    {"en": "I save my money in a piggy bank.", "zh": "我把钱存进存钱罐。"},
+    {"en": "The kind doctor saves the little boy.", "zh": "善良的医生救了那个小男孩。"}
+  ],
+  "say": [
+    {"en": "Please say it again slowly.", "zh": "请慢慢再说一遍。"},
+    {"en": "What do you want to say?", "zh": "你想说什么？"}
+  ],
+  "school": [
+    {"en": "I go to school by bike every day.", "zh": "我每天骑自行车上学。"},
+    {"en": "Our school is big and clean.", "zh": "我们的学校又大又干净。"}
+  ],
+  "sea": [
+    {"en": "The blue sea is very wide.", "zh": "蓝色的大海很辽阔。"},
+    {"en": "Many fish live in the sea.", "zh": "许多鱼生活在海里。"}
+  ],
+  "see": [
+    {"en": "Nice to see you again.", "zh": "很高兴再次见到你。"},
+    {"en": "I can see a bird in the sky.", "zh": "我能看见天上有一只鸟。"}
+  ],
+  "sense": [
+    {"en": "Dogs have a sharp sense of smell.", "zh": "狗有灵敏的嗅觉。"},
+    {"en": "We learn the world with our five senses.", "zh": "我们用五种感官认识世界。"}
+  ],
+  "seven": [
+    {"en": "I usually get up at seven.", "zh": "我通常七点起床。"},
+    {"en": "There are seven days in a week.", "zh": "一周有七天。"}
+  ],
+  "seventeen": [
+    {"en": "My cousin is seventeen years old.", "zh": "我表哥十七岁。"},
+    {"en": "Three and fourteen is seventeen.", "zh": "三加十四等于十七。"}
+  ],
+  "share": [
+    {"en": "Let us share the big cake.", "zh": "我们分着吃这个大蛋糕吧。"},
+    {"en": "I share my toys with my friends.", "zh": "我和朋友分享我的玩具。"}
+  ],
+  "she": [
+    {"en": "She is my little sister.", "zh": "她是我的妹妹。"},
+    {"en": "She can sing and dance well.", "zh": "她唱歌跳舞都很好。"}
+  ],
+  "shelf": [
+    {"en": "The books are on the tall shelf.", "zh": "书在高架子上。"},
+    {"en": "Put the blue cup on the shelf.", "zh": "把蓝色的杯子放在架子上。"}
+  ],
+  "short": [
+    {"en": "My pencil is too short.", "zh": "我的铅笔太短了。"},
+    {"en": "The short boy is very strong.", "zh": "那个矮个子男孩很壮。"}
+  ],
+  "sing": [
+    {"en": "She can sing English songs.", "zh": "她会唱英文歌。"},
+    {"en": "Let us sing a happy song together.", "zh": "我们一起唱一首快乐的歌吧。"}
+  ],
+  "sister": [
+    {"en": "This is my elder sister.", "zh": "这是我的姐姐。"},
+    {"en": "My sister likes drawing pictures.", "zh": "我姐姐喜欢画画。"}
+  ],
+  "six": [
+    {"en": "I have six colour pencils.", "zh": "我有六支彩色铅笔。"},
+    {"en": "It is six o'clock now.", "zh": "现在六点了。"}
+  ],
+  "sixteen": [
+    {"en": "There are sixteen boys in the room.", "zh": "房间里有十六个男孩。"},
+    {"en": "Ten and six makes sixteen.", "zh": "十加六等于十六。"}
+  ],
+  "slow": [
+    {"en": "The old turtle is very slow.", "zh": "老乌龟很慢。"},
+    {"en": "The slow bus comes at last.", "zh": "慢吞吞的公交车终于来了。"}
+  ],
+  "small": [
+    {"en": "The little bird is small.", "zh": "这只小鸟很小。"},
+    {"en": "I live in a small quiet town.", "zh": "我住在一个安静的小镇上。"}
+  ],
+  "smell": [
+    {"en": "The pink flowers smell sweet.", "zh": "粉色的花闻起来很香。"},
+    {"en": "What a nice smell in the kitchen!", "zh": "厨房里的味道真香！"}
+  ],
+  "smile": [
+    {"en": "She has a warm big smile.", "zh": "她有着温暖灿烂的笑容。"},
+    {"en": "Please smile at the camera.", "zh": "请对着镜头笑一笑。"}
+  ],
+  "so": [
+    {"en": "Thank you so much for your help.", "zh": "非常感谢你的帮助。"},
+    {"en": "It is so hot in the room.", "zh": "房间里真热。"}
+  ],
+  "some": [
+    {"en": "Have some warm water, please.", "zh": "请喝点温水。"},
+    {"en": "I have some good new friends.", "zh": "我有一些要好的新朋友。"}
+  ],
+  "song": [
+    {"en": "This is my favourite English song.", "zh": "这是我最喜欢的英文歌。"},
+    {"en": "Let us learn a new song today.", "zh": "我们今天学一首新歌吧。"}
+  ],
+  "soup": [
+    {"en": "The hot tomato soup smells nice.", "zh": "热腾腾的西红柿汤闻起来很香。"},
+    {"en": "I have a bowl of soup for lunch.", "zh": "我午餐喝一碗汤。"}
+  ],
+  "spend": [
+    {"en": "I spend an hour reading every day.", "zh": "我每天花一个小时读书。"},
+    {"en": "We spend the weekend at home.", "zh": "我们在家过周末。"}
+  ],
+  "still": [
+    {"en": "He is still doing his homework.", "zh": "他还在做作业。"},
+    {"en": "My grandma is still healthy.", "zh": "我奶奶仍然很健康。"}
+  ],
+  "student": [
+    {"en": "I am a happy primary school student.", "zh": "我是一名快乐的小学生。"},
+    {"en": "There are forty students in our class.", "zh": "我们班有四十个学生。"}
+  ]
+}

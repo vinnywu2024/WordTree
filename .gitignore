@@ -1,0 +1,53 @@
+# ===== 依赖与构建产物 =====
+node_modules/
+dist/
+build/
+*.log
+
+# ===== Python 后端 =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+venv_kokoro/
+*.egg-info/
+.pytest_cache/
+
+# ===== 模型权重（体积大，不随代码分发） =====
+models/
+
+# ===== 密钥与环境变量（严禁入库） =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+
+# ===== 个人学习数据（隐私，不入库） =====
+04_测试/学习数据/*
+!04_测试/学习数据/.gitkeep
+user-data/
+
+# ===== 版本备份（构建产物不入库，演示版通过 Release 发布） =====
+05_版本备份/*
+!05_版本备份/.gitkeep
+
+# ===== 预生成语音包（可由脚本重新生成，二进制大文件不入库） =====
+06_后端/audio_cache/
+06_后端/audio_packs/
+06_后端/audio_cache_letters/
+
+# ===== 内部运维资产（本机部署脚本/指南/日志，不进公开仓库） =====
+06_后端/deployment/
+tools/kokoro_samples/
+
+# ===== 内部演进日志（含内网地址/本机路径，仅本机留档） =====
+01_需求文档/开发日志.md
+
+# ===== 系统与编辑器文件 =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

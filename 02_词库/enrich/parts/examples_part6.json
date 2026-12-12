@@ -1,0 +1,82 @@
+{
+  "bye": [
+    {"en": "Bye, see you tomorrow.", "zh": "再见，明天见。"},
+    {"en": "Say bye to your teacher.", "zh": "跟你的老师说再见。"}
+  ],
+  "cake": [
+    {"en": "We share a birthday cake.", "zh": "我们分吃一个生日蛋糕。"},
+    {"en": "Mum makes a chocolate cake.", "zh": "妈妈做了一个巧克力蛋糕。"}
+  ],
+  "can": [
+    {"en": "I can swim very well.", "zh": "我游泳游得很好。"},
+    {"en": "Can you say it in English?", "zh": "你能用英语说吗？"}
+  ],
+  "canada": [
+    {"en": "My pen pal is from Canada.", "zh": "我的笔友来自加拿大。"},
+    {"en": "Canada is a big country.", "zh": "加拿大是一个很大的国家。"}
+  ],
+  "candy": [
+    {"en": "The little girl likes candy.", "zh": "小女孩喜欢糖果。"},
+    {"en": "Do not eat too much candy.", "zh": "别吃太多糖果。"}
+  ],
+  "cap": [
+    {"en": "He wears a blue baseball cap.", "zh": "他戴着一顶蓝色的棒球帽。"},
+    {"en": "Take off your cap in class.", "zh": "上课时请摘下帽子。"}
+  ],
+  "car": [
+    {"en": "My father drives a red car.", "zh": "我爸爸开一辆红色的车。"},
+    {"en": "The toy car runs fast.", "zh": "玩具车跑得很快。"}
+  ],
+  "card": [
+    {"en": "I make a card for my mum.", "zh": "我给妈妈做了一张卡片。"},
+    {"en": "Here is a birthday card for you.", "zh": "这是给你的生日卡片。"}
+  ],
+  "cat": [
+    {"en": "The black cat likes fish.", "zh": "黑猫喜欢吃鱼。"},
+    {"en": "A little cat sleeps on the sofa.", "zh": "一只小猫在沙发上睡觉。"}
+  ],
+  "china": [
+    {"en": "I come from China.", "zh": "我来自中国。"},
+    {"en": "China is a great country.", "zh": "中国是一个伟大的国家。"}
+  ],
+  "choose": [
+    {"en": "Choose a book you like.", "zh": "选一本你喜欢的书。"},
+    {"en": "You can choose red or blue.", "zh": "你可以选红色或蓝色。"}
+  ],
+  "class": [
+    {"en": "We are in the same class.", "zh": "我们在同一个班。"},
+    {"en": "English class is fun.", "zh": "英语课很有趣。"}
+  ],
+  "classmate": [
+    {"en": "Tom is my new classmate.", "zh": "汤姆是我的新同学。"},
+    {"en": "I play with my classmates after school.", "zh": "放学后我和同学们一起玩。"}
+  ],
+  "colour": [
+    {"en": "What colour is your bag?", "zh": "你的书包是什么颜色？"},
+    {"en": "Green is my favourite colour.", "zh": "绿色是我最喜欢的颜色。"}
+  ],
+  "colourful": [
+    {"en": "The garden has colourful flowers.", "zh": "花园里有五颜六色的花。"},
+    {"en": "She wears a colourful dress.", "zh": "她穿着一条色彩鲜艳的裙子。"}
+  ],
+  "computer": [
+    {"en": "I learn English on the computer.", "zh": "我在电脑上学英语。"},
+    {"en": "There is a computer in our classroom.", "zh": "我们教室里有一台电脑。"}
+  ],
+  "cool": [
+    {"en": "It is cool and windy in autumn.", "zh": "秋天凉爽又多风。"},
+    {"en": "Your new bike looks really cool.", "zh": "你的新自行车看起来真酷。"}
+  ],
+  "cousin": [
+    {"en": "My cousin lives in Canada.", "zh": "我表哥住在加拿大。"},
+    {"en": "I often play with my cousin.", "zh": "我经常和表哥一起玩。"}
+  ],
+  "cut": [
+    {"en": "Let us cut the birthday cake.", "zh": "我们切生日蛋糕吧。"},
+    {"en": "Be careful not to cut your finger.", "zh": "小心别割到手指。"}
+  ],
+  "cute": [
+    {"en": "The panda baby is so cute.", "zh": "熊猫宝宝太可爱了。"},
+    {"en": "What a cute little dog!", "zh": "多可爱的小狗啊！"}
+  ]
+}

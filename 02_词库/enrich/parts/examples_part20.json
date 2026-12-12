@@ -1,0 +1,146 @@
+{
+  "sunday": [
+    {"en": "We visit our grandma on Sunday.", "zh": "我们星期天看望奶奶。"},
+    {"en": "Sunday is a happy family day.", "zh": "星期天是快乐的家庭日。"}
+  ],
+  "swim": [
+    {"en": "We swim in the cool lake in summer.", "zh": "夏天我们在清凉的湖里游泳。"},
+    {"en": "The little girl can swim very fast.", "zh": "小女孩游泳游得很快。"}
+  ],
+  "take care of": [
+    {"en": "I take care of my little sister at home.", "zh": "我在家照顾我的小妹妹。"},
+    {"en": "Please take care of your pet dog well.", "zh": "请好好照顾你的宠物狗。"}
+  ],
+  "tea": [
+    {"en": "Grandpa drinks hot tea in the afternoon.", "zh": "爷爷下午喝热茶。"},
+    {"en": "Would you like a warm cup of tea?", "zh": "你想喝一杯温茶吗？"}
+  ],
+  "team": [
+    {"en": "Our school football team plays well.", "zh": "我们学校足球队踢得很好。"},
+    {"en": "We work hard together as a team.", "zh": "我们作为团队一起努力。"}
+  ],
+  "teeth": [
+    {"en": "I brush my teeth twice every day.", "zh": "我每天刷两次牙。"},
+    {"en": "The baby has two little white teeth.", "zh": "宝宝有两颗小白牙。"}
+  ],
+  "then": [
+    {"en": "First wash your hands, then eat lunch.", "zh": "先洗手，再吃午饭。"},
+    {"en": "Finish your homework, and then play.", "zh": "先完成作业，然后再玩。"}
+  ],
+  "thursday": [
+    {"en": "We have a PE class on Thursday.", "zh": "我们星期四有体育课。"},
+    {"en": "There is a word test next Thursday.", "zh": "下周四有单词测试。"}
+  ],
+  "tip": [
+    {"en": "Here is a useful tip for learning words.", "zh": "这是一条学单词的实用小贴士。"},
+    {"en": "Thanks for your kind little tip.", "zh": "谢谢你善意的小建议。"}
+  ],
+  "tooth": [
+    {"en": "Each clean tooth looks white.", "zh": "每颗干净的牙齿都很白。"},
+    {"en": "I have a bad tooth and rest today.", "zh": "我有颗牙疼，今天休息。"}
+  ],
+  "tour": [
+    {"en": "We take a tour of the old city.", "zh": "我们游览这座古城。"},
+    {"en": "The city tour starts at eight.", "zh": "城市游览八点开始。"}
+  ],
+  "travel": [
+    {"en": "We travel around the country by train.", "zh": "我们坐火车环游全国。"},
+    {"en": "I love to travel with my family.", "zh": "我喜欢和家人一起旅行。"}
+  ],
+  "tree": [
+    {"en": "There is a big green tree in the yard.", "zh": "院子里有一棵绿色的大树。"},
+    {"en": "Little birds sing in the tall tree.", "zh": "小鸟在高高的树上唱歌。"}
+  ],
+  "trip": [
+    {"en": "We have a fun school trip in spring.", "zh": "春天我们有一次有趣的学校旅行。"},
+    {"en": "Have a nice and safe trip!", "zh": "祝旅途愉快又平安！"}
+  ],
+  "tuesday": [
+    {"en": "We have a music class on Tuesday.", "zh": "我们星期二有音乐课。"},
+    {"en": "See you in the library next Tuesday.", "zh": "下周二图书馆见。"}
+  ],
+  "turn": [
+    {"en": "Turn left at the second crossing.", "zh": "在第二个十字路口左转。"},
+    {"en": "It is your turn to read the word.", "zh": "轮到你读单词了。"}
+  ],
+  "twice": [
+    {"en": "I read each new word twice.", "zh": "我把每个新单词读两遍。"},
+    {"en": "We visit the science museum twice a year.", "zh": "我们一年参观两次科学博物馆。"}
+  ],
+  "umbrella": [
+    {"en": "Take an umbrella on a rainy day.", "zh": "下雨天带上一把伞。"},
+    {"en": "The red umbrella over there is hers.", "zh": "那边那把红伞是她的。"}
+  ],
+  "underground": [
+    {"en": "We go by underground in the big city.", "zh": "在大城市我们坐地铁出行。"},
+    {"en": "The underground train is fast and clean.", "zh": "地铁又快又干净。"}
+  ],
+  "usually": [
+    {"en": "I usually get up at seven o'clock.", "zh": "我通常七点起床。"},
+    {"en": "What do you usually do after school?", "zh": "放学后你通常做什么？"}
+  ],
+  "village": [
+    {"en": "My grandparents live in a quiet village.", "zh": "我祖父母住在一个安静的村庄。"},
+    {"en": "The little village sits near a river.", "zh": "小村庄坐落在一条河边。"}
+  ],
+  "visit": [
+    {"en": "We visit the city museum on Friday.", "zh": "我们星期五参观城市博物馆。"},
+    {"en": "I visit my kind aunt every month.", "zh": "我每个月看望和蔼的阿姨。"}
+  ],
+  "wait": [
+    {"en": "Please wait for me at the gate.", "zh": "请在大门口等我。"},
+    {"en": "Wait a minute while I get my bag.", "zh": "等我一下，我去拿书包。"}
+  ],
+  "waterfall": [
+    {"en": "There is a beautiful waterfall in the hills.", "zh": "山里有一道美丽的瀑布。"},
+    {"en": "The white waterfall runs down the rock.", "zh": "白色的瀑布从岩石上流下。"}
+  ],
+  "way": [
+    {"en": "Can you tell me the way to the park?", "zh": "你能告诉我去公园的路吗？"},
+    {"en": "There are many good ways to learn words.", "zh": "学单词有很多好方法。"}
+  ],
+  "wednesday": [
+    {"en": "We have an art class on Wednesday.", "zh": "我们星期三有美术课。"},
+    {"en": "See you at school next Wednesday.", "zh": "下周三学校见。"}
+  ],
+  "weekend": [
+    {"en": "We have a lot of fun on the weekend.", "zh": "周末我们玩得很开心。"},
+    {"en": "What do you do at the weekend?", "zh": "你周末都做些什么？"}
+  ],
+  "wind": [
+    {"en": "The strong wind blows the leaves.", "zh": "大风把叶子吹落。"},
+    {"en": "A cold wind comes in winter.", "zh": "冬天刮来寒冷的风。"}
+  ],
+  "wish": [
+    {"en": "I wish you a happy birthday.", "zh": "祝你生日快乐。"},
+    {"en": "Make a wish before you blow the candles.", "zh": "吹蜡烛前先许个愿。"}
+  ],
+  "wonderful": [
+    {"en": "What a wonderful sunny day!", "zh": "多美好的晴朗日子！"},
+    {"en": "The family trip is really wonderful.", "zh": "这次家庭旅行真是太棒了。"}
+  ],
+  "world": [
+    {"en": "There are many countries in the world.", "zh": "世界上有许多国家。"},
+    {"en": "English is a useful world language.", "zh": "英语是一门有用的世界语言。"}
+  ],
+  "worried": [
+    {"en": "She looks worried about the test.", "zh": "她看起来很担心考试。"},
+    {"en": "Don't be worried, you will do well.", "zh": "别担心，你会做得很好。"}
+  ],
+  "worry": [
+    {"en": "Don't worry, I can help you.", "zh": "别担心，我可以帮你。"},
+    {"en": "There is no need to worry about it.", "zh": "没有必要为此担心。"}
+  ],
+  "wrong": [
+    {"en": "This word in your answer is wrong.", "zh": "你答案里的这个单词错了。"},
+    {"en": "What is wrong with your little foot?", "zh": "你的小脚怎么了？"}
+  ],
+  "young": [
+    {"en": "The young little tree grows fast.", "zh": "幼小的树长得很快。"},
+    {"en": "My grandma is still young at heart.", "zh": "我奶奶仍然人老心不老。"}
+  ],
+  "yours": [
+    {"en": "This story book is yours.", "zh": "这本故事书是你的。"},
+    {"en": "Is the blue pen on the desk yours?", "zh": "书桌上的蓝钢笔是你的吗？"}
+  ]
+}

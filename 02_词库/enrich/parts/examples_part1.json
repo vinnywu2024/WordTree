@@ -1,0 +1,114 @@
+{
+  "about": [
+    {"en": "What about you?", "zh": "你呢？"},
+    {"en": "It is a book about a dog.", "zh": "这是一本关于一只狗的书。"}
+  ],
+  "after": [
+    {"en": "I read after school.", "zh": "我放学后读书。"},
+    {"en": "Run after me, please.", "zh": "请跟在我后面跑。"}
+  ],
+  "air": [
+    {"en": "The air is clean.", "zh": "空气很清新。"},
+    {"en": "Birds fly in the air.", "zh": "鸟儿在空中飞。"}
+  ],
+  "all": [
+    {"en": "We all like apples.", "zh": "我们都喜欢苹果。"},
+    {"en": "All the boys are here.", "zh": "所有的男孩都在这儿。"}
+  ],
+  "animal": [
+    {"en": "A cat is an animal.", "zh": "猫是一种动物。"},
+    {"en": "I love farm animals.", "zh": "我喜欢农场动物。"}
+  ],
+  "apple": [
+    {"en": "I eat an apple every day.", "zh": "我每天吃一个苹果。"},
+    {"en": "The apple is red.", "zh": "这个苹果是红色的。"}
+  ],
+  "arm": [
+    {"en": "This is my arm.", "zh": "这是我的手臂。"},
+    {"en": "Raise your arm, please.", "zh": "请举起你的手臂。"}
+  ],
+  "at": [
+    {"en": "Look at the blackboard.", "zh": "看黑板。"},
+    {"en": "I am at home now.", "zh": "我现在在家。"}
+  ],
+  "aunt": [
+    {"en": "My aunt is very kind.", "zh": "我的阿姨很和蔼。"},
+    {"en": "This is my aunt.", "zh": "这是我的阿姨。"}
+  ],
+  "baby": [
+    {"en": "The baby is cute.", "zh": "这个婴儿很可爱。"},
+    {"en": "The baby can walk now.", "zh": "这个婴儿现在会走路了。"}
+  ],
+  "back": [
+    {"en": "I go back home at five.", "zh": "我五点回家。"},
+    {"en": "My back hurts a little.", "zh": "我的背有点疼。"}
+  ],
+  "bag": [
+    {"en": "This is my school bag.", "zh": "这是我的书包。"},
+    {"en": "Put the book in the bag.", "zh": "把书放进包里。"}
+  ],
+  "ball": [
+    {"en": "The ball is big.", "zh": "这个球很大。"},
+    {"en": "Let us play ball together.", "zh": "我们一起玩球吧。"}
+  ],
+  "banana": [
+    {"en": "I like yellow bananas.", "zh": "我喜欢黄色的香蕉。"},
+    {"en": "The monkey eats a banana.", "zh": "猴子吃一根香蕉。"}
+  ],
+  "bear": [
+    {"en": "The bear is big and brown.", "zh": "这只熊又大又棕。"},
+    {"en": "I have a toy bear.", "zh": "我有一只玩具熊。"}
+  ],
+  "big": [
+    {"en": "The elephant is very big.", "zh": "大象非常大。"},
+    {"en": "I have a big red box.", "zh": "我有一个红色的大盒子。"}
+  ],
+  "bird": [
+    {"en": "The bird can fly high.", "zh": "这只鸟能飞得很高。"},
+    {"en": "A small bird is in the tree.", "zh": "树上有一只小鸟。"}
+  ],
+  "black": [
+    {"en": "The little cat is black.", "zh": "这只小猫是黑色的。"},
+    {"en": "I have a black pen.", "zh": "我有一支黑色的钢笔。"}
+  ],
+  "blue": [
+    {"en": "The sky is blue today.", "zh": "今天天空是蓝色的。"},
+    {"en": "My new bag is blue.", "zh": "我的新书包是蓝色的。"}
+  ],
+  "boat": [
+    {"en": "The boat is very small.", "zh": "这艘船很小。"},
+    {"en": "We go to the island by boat.", "zh": "我们坐船去岛上。"}
+  ],
+  "body": [
+    {"en": "Move your body with me.", "zh": "跟我一起活动身体。"},
+    {"en": "My body is warm.", "zh": "我的身体很暖和。"}
+  ],
+  "book": [
+    {"en": "This book is interesting.", "zh": "这本书很有趣。"},
+    {"en": "I read a book at night.", "zh": "我晚上读一本书。"}
+  ],
+  "box": [
+    {"en": "The red box is on the desk.", "zh": "红盒子在书桌上。"},
+    {"en": "Open the box, please.", "zh": "请打开盒子。"}
+  ],
+  "boy": [
+    {"en": "The boy is tall and strong.", "zh": "这个男孩又高又壮。"},
+    {"en": "He is a good boy.", "zh": "他是个好男孩。"}
+  ],
+  "bread": [
+    {"en": "I have some bread for breakfast.", "zh": "我早餐吃一些面包。"},
+    {"en": "The bread smells nice.", "zh": "面包闻起来很香。"}
+  ],
+  "breakfast": [
+    {"en": "I have eggs and milk for breakfast.", "zh": "我早餐吃鸡蛋、喝牛奶。"},
+    {"en": "Breakfast is ready now.", "zh": "早餐现在准备好了。"}
+  ],
+  "brother": [
+    {"en": "This is my little brother.", "zh": "这是我的弟弟。"},
+    {"en": "My brother is five years old.", "zh": "我弟弟五岁。"}
+  ],
+  "brown": [
+    {"en": "The big bear is brown.", "zh": "这只大熊是棕色的。"},
+    {"en": "I have a pair of brown shoes.", "zh": "我有一双棕色的鞋子。"}
+  ]
+}

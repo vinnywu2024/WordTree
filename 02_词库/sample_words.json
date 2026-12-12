@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "textbooks": [
+    { "id": "pep_g3", "name": "人教版PEP（三年级起点）" },
+    { "id": "sl_g1", "name": "人教版新起点（一年级起点）" }
+  ],
+  "words": [
+    {
+      "id": "dumpling",
+      "word": "dumpling",
+      "phonetic": "/ˈdʌmplɪŋ/",
+      "pos": "n.",
+      "meaning": "饺子",
+      "image": "emoji:🥟",
+      "spell": ["d", "u", "m", "p", "l", "i", "n", "g"],
+      "examples": [
+        { "en": "I like dumplings.", "zh": "我喜欢饺子。" },
+        { "en": "We eat dumplings on Spring Festival.", "zh": "我们在春节吃饺子。" }
+      ],
+      "textbook_refs": [
+        { "textbook": "pep_g3", "grade": 5, "volume": "上", "unit": 5 }
+      ],
+      "relations": {
+        "sound": [],
+        "topic": ["noodles", "rice", "fish"],
+        "morph": ["dumplings"]
+      },
+      "source": { "examples": "自编", "image": "emoji" }
+    },
+    {
+      "id": "music",
+      "word": "music",
+      "phonetic": "/ˈmjuːzɪk/",
+      "pos": "n.",
+      "meaning": "音乐",
+      "image": "emoji:🎵",
+      "spell": ["m", "u", "s", "i", "c"],
+      "examples": [
+        { "en": "Do you like music?", "zh": "你喜欢音乐吗？" },
+        { "en": "I listen to music after school.", "zh": "我放学后听音乐。" }
+      ],
+      "textbook_refs": [
+        { "textbook": "pep_g3", "grade": 3, "volume": "下", "unit": 6 }
+      ],
+      "relations": {
+        "sound": [],
+        "topic": ["piano", "guitar", "song", "sing"],
+        "morph": ["musical", "musician"]
+      },
+      "source": { "examples": "自编", "image": "emoji" }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "tail": [
+    {"en": "The little dog wags its tail.", "zh": "小狗摇着尾巴。"},
+    {"en": "The monkey has a long tail.", "zh": "猴子有一条长尾巴。"}
+  ],
+  "talk": [
+    {"en": "Let us talk in English.", "zh": "我们用英语交谈吧。"},
+    {"en": "Please talk quietly in the library.", "zh": "在图书馆请小声说话。"}
+  ],
+  "tall": [
+    {"en": "The giraffe is very tall.", "zh": "长颈鹿非常高。"},
+    {"en": "My father is tall and strong.", "zh": "我爸爸又高又壮。"}
+  ],
+  "taste": [
+    {"en": "Taste the hot soup, please.", "zh": "请尝尝这热汤。"},
+    {"en": "The red apple tastes sweet.", "zh": "红苹果尝起来很甜。"}
+  ],
+  "teacher": [
+    {"en": "Our English teacher is kind.", "zh": "我们的英语老师很和蔼。"},
+    {"en": "I want to be a teacher one day.", "zh": "我将来想当一名老师。"}
+  ],
+  "ten": [
+    {"en": "I have ten fingers on my hands.", "zh": "我手上有十根手指。"},
+    {"en": "Five and five makes ten.", "zh": "五加五等于十。"}
+  ],
+  "these": [
+    {"en": "These story books are mine.", "zh": "这些故事书是我的。"},
+    {"en": "What are these in the box?", "zh": "盒子里这些是什么？"}
+  ],
+  "thin": [
+    {"en": "The thin boy runs fast.", "zh": "那个瘦男孩跑得快。"},
+    {"en": "This piece of paper is very thin.", "zh": "这张纸很薄。"}
+  ],
+  "thirteen": [
+    {"en": "My elder cousin is thirteen.", "zh": "我表哥十三岁。"},
+    {"en": "Six and seven makes thirteen.", "zh": "六加七等于十三。"}
+  ],
+  "three": [
+    {"en": "I keep three pencils in my bag.", "zh": "我书包里放着三支铅笔。"},
+    {"en": "One and two makes three.", "zh": "一加二等于三。"}
+  ],
+  "tiger": [
+    {"en": "The tiger is strong and fast.", "zh": "老虎又壮又快。"},
+    {"en": "A tiger lives in the deep forest.", "zh": "老虎生活在密林里。"}
+  ],
+  "time": [
+    {"en": "What time do you go to bed?", "zh": "你几点睡觉？"},
+    {"en": "It is time for English class.", "zh": "该上英语课了。"}
+  ],
+  "today": [
+    {"en": "Today is a sunny Monday.", "zh": "今天是个晴朗的星期一。"},
+    {"en": "I feel very happy today.", "zh": "我今天感到很开心。"}
+  ],
+  "tongue": [
+    {"en": "Please stick out your tongue.", "zh": "请伸出你的舌头。"},
+    {"en": "The dog's tongue is pink.", "zh": "狗的舌头是粉色的。"}
+  ],
+  "touch": [
+    {"en": "Do not touch the hot cup.", "zh": "别碰那个烫杯子。"},
+    {"en": "Touch the soft little cat.", "zh": "摸摸这只柔软的小猫。"}
+  ],
+  "twelve": [
+    {"en": "There are twelve months in a year.", "zh": "一年有十二个月。"},
+    {"en": "I have twelve crayons in the box.", "zh": "我盒子里有十二支蜡笔。"}
+  ],
+  "twenty": [
+    {"en": "There are twenty desks in the room.", "zh": "房间里有二十张桌子。"},
+    {"en": "Ten and ten makes twenty.", "zh": "十加十等于二十。"}
+  ],
+  "two": [
+    {"en": "I have two sweet apples.", "zh": "我有两个甜苹果。"},
+    {"en": "The two boys are good friends.", "zh": "这两个男孩是好朋友。"}
+  ],
+  "uk": [
+    {"en": "My pen pal comes from the UK.", "zh": "我的笔友来自英国。"},
+    {"en": "London is a big city in the UK.", "zh": "伦敦是英国的一座大城市。"}
+  ],
+  "uncle": [
+    {"en": "My uncle works on a big farm.", "zh": "我叔叔在一个大农场工作。"},
+    {"en": "This kind man is my uncle.", "zh": "这位和蔼的男士是我叔叔。"}
+  ],
+  "under": [
+    {"en": "The black cat is under the chair.", "zh": "黑猫在椅子下面。"},
+    {"en": "Put the ball under the desk.", "zh": "把球放在书桌下面。"}
+  ],
+  "usa": [
+    {"en": "Her aunt lives in the USA.", "zh": "她的阿姨住在美国。"},
+    {"en": "New York is a busy city in the USA.", "zh": "纽约是美国一座繁忙的城市。"}
+  ],
+  "vegetable": [
+    {"en": "I eat fresh vegetables every day.", "zh": "我每天吃新鲜蔬菜。"},
+    {"en": "Carrots are my favourite vegetables.", "zh": "胡萝卜是我最喜欢的蔬菜。"}
+  ],
+  "very": [
+    {"en": "The little girl is very clever.", "zh": "这个小女孩很聪明。"},
+    {"en": "I like this picture very much.", "zh": "我非常喜欢这幅画。"}
+  ],
+  "where": [
+    {"en": "Where is my blue pencil?", "zh": "我的蓝色铅笔在哪里？"},
+    {"en": "Where do you go after school?", "zh": "你放学后去哪里？"}
+  ],
+  "white": [
+    {"en": "The soft snow is white.", "zh": "柔软的雪是白色的。"},
+    {"en": "I keep a white pet rabbit.", "zh": "我养了一只白色的宠物兔。"}
+  ],
+  "who": [
+    {"en": "Who is that girl over there?", "zh": "那边那个女孩是谁？"},
+    {"en": "Who teaches you English?", "zh": "谁教你英语？"}
+  ],
+  "woman": [
+    {"en": "The woman in red is a doctor.", "zh": "穿红衣服的女士是医生。"},
+    {"en": "Who is that kind woman?", "zh": "那位和蔼的女士是谁？"}
+  ],
+  "year": [
+    {"en": "Happy Chinese New Year!", "zh": "春节快乐！"},
+    {"en": "There are four seasons in a year.", "zh": "一年有四个季节。"}
+  ],
+  "yellow": [
+    {"en": "The little duck is yellow.", "zh": "这只小鸭子是黄色的。"},
+    {"en": "I like the yellow school bus.", "zh": "我喜欢黄色的校车。"}
+  ],
+  "yummy": [
+    {"en": "The birthday cake is yummy.", "zh": "生日蛋糕很好吃。"},
+    {"en": "What yummy noodles these are!", "zh": "这些面条真好吃！"}
+  ],
+  "zero": [
+    {"en": "My lucky number is zero.", "zh": "我的幸运数字是零。"},
+    {"en": "Five minus five leaves zero.", "zh": "五减五等于零。"}
+  ],
+  "zoo": [
+    {"en": "We go to the zoo on Sunday.", "zh": "我们星期天去动物园。"},
+    {"en": "Many animals live in the zoo.", "zh": "动物园里生活着许多动物。"}
+  ]
+}

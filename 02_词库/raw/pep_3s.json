@@ -1,0 +1,39 @@
+{
+  "textbook": "pep",
+  "code": "3s",
+  "grade": 3,
+  "volume": "上",
+  "source_note": "单词清单与单元归属经公开词汇表多源交叉核对（事实层）",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Making friends",
+      "words": ["name", "nice", "ear", "hand", "eye", "mouth", "arm", "can", "share", "smile", "listen", "help", "say", "friend", "good"]
+    },
+    {
+      "unit": 2,
+      "title": "Different families",
+      "words": ["mum", "dad", "grandma", "grandpa", "grandfather", "grandmother", "mother", "father", "me", "sister", "family", "have", "big", "cousin", "brother", "baby", "uncle", "aunt", "small"]
+    },
+    {
+      "unit": 3,
+      "title": "Our animal friends",
+      "words": ["like", "dog", "pet", "cat", "fish", "bird", "rabbit", "go", "zoo", "fox", "Miss", "panda", "red panda", "cute", "monkey", "tiger", "elephant", "lion", "animal", "giraffe", "tall", "fast"]
+    },
+    {
+      "unit": 4,
+      "title": "Plants around us",
+      "words": ["apple", "banana", "farm", "air", "orange", "grape", "school"]
+    },
+    {
+      "unit": 5,
+      "title": "The colourful world",
+      "words": ["colour", "orange", "green", "red", "blue", "make", "brown", "bear", "yellow", "duck", "sea", "some", "pink", "draw", "white", "black", "purple"]
+    },
+    {
+      "unit": 6,
+      "title": "Useful numbers",
+      "words": ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "old", "year", "cut", "eat", "cake", "o'clock"]
+    }
+  ]
+}

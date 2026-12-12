@@ -1,0 +1,122 @@
+{
+  "dad": [
+    {"en": "Dad, where are my keys?", "zh": "爸爸，我的钥匙在哪里？"},
+    {"en": "My dad can fix my bike.", "zh": "我爸爸会修我的自行车。"}
+  ],
+  "dance": [
+    {"en": "She can dance beautifully.", "zh": "她跳舞跳得很美。"},
+    {"en": "Let us dance to the music.", "zh": "我们跟着音乐跳舞吧。"}
+  ],
+  "dog": [
+    {"en": "The dog is our good friend.", "zh": "狗是我们的好朋友。"},
+    {"en": "My little dog runs very fast.", "zh": "我的小狗跑得很快。"}
+  ],
+  "doll": [
+    {"en": "The girl has a pretty doll.", "zh": "女孩有一个漂亮的洋娃娃。"},
+    {"en": "I play with my doll at home.", "zh": "我在家玩洋娃娃。"}
+  ],
+  "draw": [
+    {"en": "I like to draw cute animals.", "zh": "我喜欢画可爱的动物。"},
+    {"en": "Draw a big circle on the paper.", "zh": "在纸上画一个大圆。"}
+  ],
+  "duck": [
+    {"en": "The yellow duck swims in the river.", "zh": "黄鸭子在河里游泳。"},
+    {"en": "Ducks like to eat corn.", "zh": "鸭子喜欢吃玉米。"}
+  ],
+  "ear": [
+    {"en": "The rabbit has two long ears.", "zh": "兔子有两只长耳朵。"},
+    {"en": "I hear the music with my ears.", "zh": "我用耳朵听音乐。"}
+  ],
+  "eat": [
+    {"en": "We eat dinner together at seven.", "zh": "我们七点一起吃晚饭。"},
+    {"en": "Tigers like to eat meat.", "zh": "老虎喜欢吃肉。"}
+  ],
+  "egg": [
+    {"en": "I have an egg and milk for breakfast.", "zh": "我早餐吃一个鸡蛋、喝牛奶。"},
+    {"en": "The brown hen lays an egg.", "zh": "棕色的母鸡下了一个蛋。"}
+  ],
+  "eight": [
+    {"en": "Four and four makes eight.", "zh": "四加四等于八。"},
+    {"en": "There are eight red apples in the bag.", "zh": "包里有八个红苹果。"}
+  ],
+  "eighteen": [
+    {"en": "Ten and eight makes eighteen.", "zh": "十加八等于十八。"},
+    {"en": "There are eighteen ducks on the farm.", "zh": "农场里有十八只鸭子。"}
+  ],
+  "elephant": [
+    {"en": "The elephant has a long nose.", "zh": "大象有一条长鼻子。"},
+    {"en": "Elephants are big and strong.", "zh": "大象又大又壮。"}
+  ],
+  "eleven": [
+    {"en": "Five and six makes eleven.", "zh": "五加六等于十一。"},
+    {"en": "There are eleven players in the team.", "zh": "球队里有十一名队员。"}
+  ],
+  "english": [
+    {"en": "I speak English every day.", "zh": "我每天说英语。"},
+    {"en": "Our English class starts at nine.", "zh": "我们的英语课九点开始。"}
+  ],
+  "eraser": [
+    {"en": "Can I use your pink eraser?", "zh": "我能用你的粉色橡皮吗？"},
+    {"en": "The new eraser is on the desk.", "zh": "新橡皮在书桌上。"}
+  ],
+  "eye": [
+    {"en": "She has big bright eyes.", "zh": "她有明亮的大眼睛。"},
+    {"en": "We see the world with our eyes.", "zh": "我们用眼睛看世界。"}
+  ],
+  "face": [
+    {"en": "Wash your face in the morning.", "zh": "早上洗洗你的脸。"},
+    {"en": "The baby has a round face.", "zh": "宝宝有一张圆脸。"}
+  ],
+  "family": [
+    {"en": "I have a warm happy family.", "zh": "我有一个温暖幸福的家。"},
+    {"en": "There are four people in my family.", "zh": "我家有四口人。"}
+  ],
+  "farm": [
+    {"en": "My uncle works on a big farm.", "zh": "我叔叔在一个大农场工作。"},
+    {"en": "We see many animals on the farm.", "zh": "我们在农场看到许多动物。"}
+  ],
+  "fast": [
+    {"en": "The brown horse runs very fast.", "zh": "棕色的马跑得很快。"},
+    {"en": "Please do not walk so fast.", "zh": "请别走那么快。"}
+  ],
+  "fat": [
+    {"en": "The fat pink pig is sleeping.", "zh": "胖胖的粉猪正在睡觉。"},
+    {"en": "The little cat is fat and cute.", "zh": "这只小猫又胖又可爱。"}
+  ],
+  "father": [
+    {"en": "My father is a tall strong man.", "zh": "我爸爸是个又高又壮的男人。"},
+    {"en": "I give my father a nice gift.", "zh": "我送给爸爸一份好礼物。"}
+  ],
+  "fifteen": [
+    {"en": "Seven and eight makes fifteen.", "zh": "七加八等于十五。"},
+    {"en": "There are fifteen books on the shelf.", "zh": "架子上有十五本书。"}
+  ],
+  "find": [
+    {"en": "I cannot find my blue pen.", "zh": "我找不到我的蓝色钢笔。"},
+    {"en": "Let us find the right answer.", "zh": "我们找出正确答案吧。"}
+  ],
+  "fish": [
+    {"en": "A little fish swims in the water.", "zh": "一条小鱼在水里游。"},
+    {"en": "We have fresh fish for dinner.", "zh": "我们晚饭吃新鲜的鱼。"}
+  ],
+  "five": [
+    {"en": "There are five fingers on one hand.", "zh": "一只手有五根手指。"},
+    {"en": "Two and three makes five.", "zh": "二加三等于五。"}
+  ],
+  "four": [
+    {"en": "A cat has four short legs.", "zh": "猫有四条短腿。"},
+    {"en": "One and three makes four.", "zh": "一加三等于四。"}
+  ],
+  "fourteen": [
+    {"en": "Six and eight makes fourteen.", "zh": "六加八等于十四。"},
+    {"en": "There are fourteen girls in our class.", "zh": "我们班有十四个女孩。"}
+  ],
+  "fox": [
+    {"en": "The red fox is very clever.", "zh": "红狐狸很聪明。"},
+    {"en": "A fox runs through the forest.", "zh": "一只狐狸跑过森林。"}
+  ],
+  "friend": [
+    {"en": "She is my best friend at school.", "zh": "她是我在学校最好的朋友。"},
+    {"en": "Let us be good friends forever.", "zh": "我们永远做好朋友吧。"}
+  ]
+}

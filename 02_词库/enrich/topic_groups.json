@@ -1,0 +1,94 @@
+{
+  "动物": {
+    "icon": "🐾",
+    "words": ["animal", "bee", "bear", "bird", "cat", "cow", "chicken", "dog", "duck", "elephant", "fish", "fox", "giraffe", "horse", "lion", "monkey", "mouse", "mice", "panda", "pet", "pig", "rabbit", "red panda", "sheep", "tiger"]
+  },
+  "水果": {
+    "icon": "🍎",
+    "words": ["apple", "banana", "coconut", "fruit", "grape", "orange"]
+  },
+  "蔬菜": {
+    "icon": "🥬",
+    "words": ["carrot", "green bean", "potato", "tomato", "vegetable"]
+  },
+  "食物": {
+    "icon": "🍱",
+    "words": ["beef", "bread", "breakfast", "cake", "candy", "dinner", "dumpling", "egg", "food", "hamburger", "hot pot", "ice cream", "lunch", "meat", "noodle", "rice", "salad", "seafood", "soup"]
+  },
+  "饮料": {
+    "icon": "🧃",
+    "words": ["juice", "milk", "tea"]
+  },
+  "颜色": {
+    "icon": "🎨",
+    "words": ["black", "blue", "brown", "colour", "colourful", "green", "orange", "pink", "purple", "red", "white", "yellow"]
+  },
+  "身体": {
+    "icon": "👁️",
+    "words": ["arm", "body", "ear", "eye", "face", "flu", "foot", "hair", "hand", "health", "leg", "mouth", "nose", "sense", "tail", "teeth", "tongue", "tooth"]
+  },
+  "家庭人物": {
+    "icon": "👨‍👩‍👧‍👦",
+    "words": ["aunt", "baby", "boy", "brother", "child", "classmate", "cousin", "dad", "family", "father", "friend", "girl", "grandfather", "grandma", "grandmother", "grandpa", "grandparent", "kid", "man", "mum", "mother", "neighbour", "parent", "people", "sister", "student", "uncle", "woman"]
+  },
+  "职业": {
+    "icon": "👷",
+    "words": ["cleaner", "cook", "delivery worker", "doctor", "driver", "factory worker", "farmer", "firefighter", "job", "nurse", "office worker", "player", "police", "police officer", "teacher", "work", "worker"]
+  },
+  "天气": {
+    "icon": "🌦️",
+    "words": ["air", "cloudy", "cold", "cool", "flood", "fog", "hot", "rainy", "snowy", "sunny", "warm", "wind", "windy"]
+  },
+  "季节": {
+    "icon": "🍂",
+    "words": ["autumn", "season", "spring", "summer", "winter"]
+  },
+  "地点建筑": {
+    "icon": "🏙️",
+    "words": ["bank", "bathroom", "bedroom", "bookstore", "bridge", "building", "centre", "cinema", "city", "class", "classroom", "community", "crossing", "door", "farm", "floor", "home", "hospital", "hotel", "hometown", "house", "kitchen", "library", "living room", "northeast", "palace", "park", "place", "playground", "police station", "post office", "road", "room", "school", "shelf", "shop", "street", "supermarket", "toilet", "village", "wall", "window", "zoo"]
+  },
+  "交通": {
+    "icon": "🚇",
+    "words": ["bike", "boat", "bus", "car", "plane", "ship", "underground"]
+  },
+  "数字": {
+    "icon": "🔢",
+    "words": ["eight", "eighteen", "eleven", "fifteen", "first", "five", "four", "fourteen", "nine", "nineteen", "one", "seven", "seventeen", "six", "sixteen", "ten", "thirteen", "three", "twelve", "twenty", "two", "zero"]
+  },
+  "时间日历": {
+    "icon": "📅",
+    "words": ["afternoon", "early", "evening", "everyday", "finally", "friday", "hour", "late", "lesson", "minute", "monday", "night", "o'clock", "now", "saturday", "sunday", "sometimes", "then", "thursday", "time", "today", "together", "twice", "tuesday", "week", "weekend", "wednesday", "year"]
+  },
+  "服装": {
+    "icon": "👕",
+    "words": ["cap", "clothes", "coat", "dress", "hat", "jacket", "raincoat", "shirt", "shoe", "shorts", "size", "sock", "sunglasses", "sweater", "trousers"]
+  },
+  "运动爱好": {
+    "icon": "🎮",
+    "words": ["art", "basketball", "chess", "dance", "draw", "film", "football", "game", "jump", "music", "pe", "piano", "ping-pong", "run", "science", "sing", "song", "sport", "star", "story", "swim", "team"]
+  },
+  "学习用品": {
+    "icon": "📚",
+    "words": ["bag", "book", "chair", "computer", "desk", "eraser", "history", "homework", "information", "list", "magazine", "map", "maths", "newspaper", "paper", "pen", "pencil", "project", "ruler", "subject", "word", "workbook"]
+  },
+  "日常物品": {
+    "icon": "📦",
+    "words": ["a box of", "app", "ball", "bowl", "box", "card", "chopsticks", "clock", "doll", "fan", "fork", "gift", "information", "internet", "knife", "light", "line", "name", "phone", "photo", "picture", "piggy bank", "plate", "habit", "robot", "rope", "rule", "snowman", "spoon", "tip", "umbrella", "way"]
+  },
+  "自然": {
+    "icon": "🌿",
+    "words": ["environment", "fire", "flower", "forest", "hill", "lake", "leaf", "lotus", "mountain", "nature", "plant", "river", "root", "sea", "seed", "stem", "stone", "tree", "waterfall", "world"]
+  },
+  "情感与评价": {
+    "icon": "😊",
+    "words": ["afraid", "angry", "beautiful", "best", "big", "busy", "clever", "cute", "delicious", "different", "easy", "excited", "famous", "fast", "fat", "fine", "free", "fun", "good", "hard", "hard-working", "healthy", "heavy", "helpful", "hungry", "interesting", "kind", "large", "last", "little", "long", "loud", "lovely", "nice", "old", "quiet", "ready", "right", "round", "sad", "safe", "short", "small", "slow", "smile", "sorry", "strong", "tall", "tired", "wet", "wonderful", "worried", "wrong", "yummy", "young", "dangerous", "cheap", "expensive", "favourite", "less", "local", "thin", "straight", "left", "matter", "tidy"]
+  },
+  "动作动词": {
+    "icon": "🏃",
+    "words": ["agree", "answer", "ask", "bring", "brush", "buy", "bye", "choose", "clean", "close", "cook", "cut", "draw", "eat", "exercise", "explore", "feel", "finish", "fly", "follow", "find", "feed", "get up", "go", "go hiking", "go home", "go to bed", "go to school", "hand out", "hear", "help", "hurt", "join", "jump", "keep", "know", "learn", "like", "listen", "look after", "love", "make", "miss", "move", "pass", "pay", "pick", "plan", "plant", "play", "pull", "push", "put", "read", "rest", "run", "save", "say", "see", "share", "show", "sing", "sleep", "smell", "spend", "stay", "stop", "study", "swim", "talk", "taste", "think", "travel", "turn", "understand", "visit", "wait", "walk", "wash", "watch tv", "wear", "wish", "worry", "sweep", "suggest", "take", "touch", "want", "waste", "has", "have", "take a walk", "take care of", "clear the table", "set the table", "turn off", "try on", "back", "carry", "check", "chore", "hurry", "start", "tidy", "tip", "tour", "trip"]
+  },
+  "国家语言": {
+    "icon": "🌍",
+    "words": ["australia", "canada", "chinese", "china", "culture", "english", "uk", "usa"]
+  }
+}

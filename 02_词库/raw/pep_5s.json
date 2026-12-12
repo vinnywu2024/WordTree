@@ -1,0 +1,39 @@
+{
+  "textbook": "pep",
+  "code": "5s",
+  "grade": 5,
+  "volume": "上",
+  "source_note": "依据新版教材单元词汇表与官方配套资源多源交叉核对（事实层）",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Different friends",
+      "words": ["team", "player", "him", "lovely", "clever", "young", "hard-working", "science", "robot", "jump", "rope", "piano", "chess", "front", "easy", "star", "wonderful", "Australia"]
+    },
+    {
+      "unit": 2,
+      "title": "My feelings",
+      "words": ["sad", "matter", "project", "centre", "agree", "finish", "Monday", "worried", "both", "excited", "wrong", "angry", "afraid", "parent", "ask", "move", "yours"]
+    },
+    {
+      "unit": 3,
+      "title": "Work and play",
+      "words": ["Wednesday", "subject", "Tuesday", "Friday", "because", "Monday", "Thursday", "start", "usually", "weekend", "sometimes", "Saturday", "Sunday", "lesson", "evening", "answer", "ping-pong", "night", "visit", "grandparent"]
+    },
+    {
+      "unit": 4,
+      "title": "Healthy habits",
+      "words": ["stay", "should", "flu", "else", "exercise", "enough", "if", "habit", "show", "phone", "then", "rest", "take care of", "check", "less", "brush", "tooth", "teeth", "twice", "hour", "free"]
+    },
+    {
+      "unit": 5,
+      "title": "Food we eat",
+      "words": ["hungry", "beef", "ice cream", "little", "dumpling", "tea", "hamburger", "Mrs", "coconut", "interesting", "seed", "pull", "stem", "root", "lotus", "lake", "world", "round", "different", "way"]
+    },
+    {
+      "unit": 6,
+      "title": "Nature and us",
+      "words": ["river", "nature", "waterfall", "forest", "famous", "mountain", "wind", "trip", "dangerous", "heavy", "hotel", "close", "umbrella", "raincoat", "worry", "fine", "fog", "flood", "fire", "know", "before", "go hiking", "bring"]
+    }
+  ]
+}

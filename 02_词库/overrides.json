@@ -1,0 +1,12 @@
+{
+  "miss": { "pos": "n.", "meaning": "小姐；老师（对女教师的称呼）" },
+  "red panda": { "phonetic": "/ˌred ˈpændə/", "pos": "n.", "meaning": "小熊猫" },
+  "app": { "phonetic": "/æp/", "pos": "n.", "meaning": "应用程序（手机应用）" },
+  "sunglasses": { "phonetic": "/ˈsʌnɡlɑːsɪz/", "pos": "n.", "meaning": "太阳镜；墨镜" },
+  "delivery worker": { "pos": "n.", "meaning": "快递员；配送员" },
+  "a box of": { "pos": "", "meaning": "一盒；一箱" },
+  "clear the table": { "pos": "", "meaning": "收拾餐桌；清理桌子" },
+  "go hiking": { "pos": "", "meaning": "去远足；去徒步" },
+  "hard-working": { "pos": "adj.", "meaning": "勤奋的；努力工作的" },
+  "workbook": { "phonetic": "/ˈwɜːkbʊk/", "pos": "n.", "meaning": "练习册；工作簿" }
+}
